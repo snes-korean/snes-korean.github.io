@@ -1,0 +1,1131 @@
+[dm] [RED] setting DM_MGS_TIMING is not in nxnative/dm/settings.tsv: no code reads it (a typo?)
+[dm] [RED] setting DM_MGS_EARLY is not in nxnative/dm/settings.tsv: no code reads it (a typo?)
+[dm]  2986.742s [program] started by program 0, launch parameter present (63 bytes)
+[dm]  2986.742s MGS4: direct WW data / en Korean resources (64 bytes)
+[dm]  2986.742s [menu] frame rate: 60 fps (the game's own period)
+[dm]  2986.743s NX2A host on Android: files /storage/emulated/0/Android/data/org.nx2a.t0100d0b01c4f4000/files/p2, RomFS /storage/emulated/0/Android/data/org.nx2a.t0100d0b01c4f4000/files/p2/RomFS, saves /data/user/0/org.nx2a.t0100d0b01c4f4000/files
+[dm]     0.045s guest thread slots in TLS_SLOT_APP blocks: K18=1 KTLS=2 KTLR=3 KGATE=4
+[dm]     0.047s [perf] temperatures for the counter: 26 chip zones readable, battery from the battery intent
+[dm]     0.047s front end: the device's gyroscope (sh5001 Gyroscope Non-wakeup) moves the controller's six-axis sensor
+[dm]     0.047s front end: shaking the device shakes the controller (threshold 1.50 G)
+[dm]     0.047s [haptics] device vibrator: yes, with amplitude control
+[dm]     0.053s [input] controller attached: Xbox Wireless Controller (device 10, sources 0x1000511, 2020:0112)
+[dm]     0.056s MGS4: Korean text independent of regional audio, applied=1
+[dm]     0.069s main: gates 50 patch_off 0xfffffffffe000000 keys 1/2/3/515396075524
+[dm]     0.069s main: base 0x7869e73000 size 0x23780000
+[dm]     0.084s sdk: gates 105 patch_off 0xc20000 keys 1/2/3/515396075524
+[dm]     0.084s sdk: base 0x78631b3000 size 0xcc0000
+[dm]     0.088s main: reloc relative=0 relr=98498 abs/glob=176 jump=473
+[dm]     0.089s sdk: _ZTVNSt3__113basic_filebufIcNS_11char_traitsIcEEEE bound to an earlier module's definition (main)
+[dm]     0.089s sdk: _ZTVNSt3__119basic_istringstreamIcNS_11char_traitsIcEENS_9allocatorIcEEEE bound to an earlier module's definition (main)
+[dm]     0.089s sdk: _ZTVNSt3__119basic_istringstreamIcNS_11char_traitsIcEENS_9allocatorIcEEEE bound to an earlier module's definition (main)
+[dm]     0.089s sdk: _ZTVNSt3__119basic_istringstreamIcNS_11char_traitsIcEENS_9allocatorIcEEEE bound to an earlier module's definition (main)
+[dm]     0.090s sdk: _ZNSt3__113basic_filebufIcNS_11char_traitsIcEEE9pbackfailEi bound to an earlier module's definition (main)
+[dm]     0.093s sdk: _ZTVNSt3__115basic_stringbufIcNS_11char_traitsIcEENS_9allocatorIcEEEE bound to an earlier module's definition (main)
+[dm]     0.094s sdk: _ZTVNSt3__114basic_ofstreamIcNS_11char_traitsIcEEEE bound to an earlier module's definition (main)
+[dm]     0.094s sdk: _ZTVNSt3__114basic_ofstreamIcNS_11char_traitsIcEEEE bound to an earlier module's definition (main)
+[dm]     0.163s sdk: reloc relative=0 relr=14519 abs/glob=11463 jump=7679 (some bound to an earlier module's definition)
+[dm]     0.163s sdk: 50 bound to an earlier module's definition in all
+[dm]     0.163s force: 303 entries hit, 626 not referenced by this game
+[dm]     0.164s sdk: NintendoSDK nnSdk-18_3_2-Relea (major 18)
+[dm]     0.164s stubs=0
+[dm] pacing: target the game's own (game profile fps_target), ceiling 0, hold on (game profile fps_hold), presents at the game's interval (game profile present_interval), governor off (set), pin 0, step-up p90, window game rate off, GPU turbo off
+[dm]     0.164s >>> nnosInitialize
+[dm]     0.164s guest AS 0x7770000000 +0xe0000000  heap 0x77a0000000 alias 0x7780000000 stack 0x7790000000
+[dm]     0.164s >>> nninitInitializeSdkModule
+[dm]     0.164s init takeover: nndiagStartup (no-op)
+[dm]     0.164s init takeover: oe::Initialize (no-op)
+[dm]     0.164s init takeover: aoc::Initialize (no-op)
+[dm]     0.164s init takeover: err::InitializeContextWriterApi (no-op)
+[dm]     0.164s init takeover: fs::InitializeForApplication (no-op)
+[dm]     0.164s init takeover: pctl::Initialize (no-op)
+[dm]     0.164s init takeover: diag::InitializeApplicationAbortObserver (no-op)
+[dm]     0.164s >>> nninitStartup
+[dm]     0.164s [mem] heap 2.61 GB (heap region 2.75 GB)
+[dm]     0.165s main: DT_INIT +0x10 (init_array 101 entries)
+[dm]     0.166s sdk: DT_INIT +0x10 (init_array 94 entries)
+[dm]     0.166s >>> nnMain
+[dm]     0.166s account::PopOpenUsers prev=0 count=1
+[dm]     0.166s fs mount rom: → /storage/emulated/0/Android/data/org.nx2a.t0100d0b01c4f4000/files/p2/RomFS (read-only)
+[dm]     0.166s oe::TryPopLaunchParameter: 64 bytes from program 0 (buffer 512)
+[dm]     0.166s fs mount tmp: → /data/user/0/org.nx2a.t0100d0b01c4f4000/files/temp
+[dm]     0.176s fs mount romdlc1: → /storage/emulated/0/Android/data/org.nx2a.t0100d0b01c4f4000/files/p2/RomFS (read-only)
+[dm]     0.184s fs mount save: → /data/user/0/org.nx2a.t0100d0b01c4f4000/files/save.work (transactional save: work directory, swapped in atomically on Commit)
+[dm]     0.188s save commit #1: /data/user/0/org.nx2a.t0100d0b01c4f4000/files/save.work swapped atomically into /data/user/0/org.nx2a.t0100d0b01c4f4000/files/save (0 save writes so far) (clone + swap 4196 us, since this transaction's first write 0 us)
+[dm]     0.192s save commit #2: /data/user/0/org.nx2a.t0100d0b01c4f4000/files/save.work swapped atomically into /data/user/0/org.nx2a.t0100d0b01c4f4000/files/save (0 save writes so far) (clone + swap 3967 us, since this transaction's first write 0 us)
+[dm]     0.197s save commit #3: /data/user/0/org.nx2a.t0100d0b01c4f4000/files/save.work swapped atomically into /data/user/0/org.nx2a.t0100d0b01c4f4000/files/save (0 save writes so far) (clone + swap 4108 us, since this transaction's first write 0 us)
+[dm]     0.201s save commit #4: /data/user/0/org.nx2a.t0100d0b01c4f4000/files/save.work swapped atomically into /data/user/0/org.nx2a.t0100d0b01c4f4000/files/save (0 save writes so far) (clone + swap 4302 us, since this transaction's first write 0 us)
+[dm]     0.204s save commit #5: /data/user/0/org.nx2a.t0100d0b01c4f4000/files/save.work swapped atomically into /data/user/0/org.nx2a.t0100d0b01c4f4000/files/save (0 save writes so far) (clone + swap 3335 us, since this transaction's first write 0 us)
+[dm]     0.208s save commit #6: /data/user/0/org.nx2a.t0100d0b01c4f4000/files/save.work swapped atomically into /data/user/0/org.nx2a.t0100d0b01c4f4000/files/save (0 save writes so far) (clone + swap 3203 us, since this transaction's first write 0 us)
+[dm]     0.211s save commit #7: /data/user/0/org.nx2a.t0100d0b01c4f4000/files/save.work swapped atomically into /data/user/0/org.nx2a.t0100d0b01c4f4000/files/save (0 save writes so far) (clone + swap 3597 us, since this transaction's first write 0 us)
+[dm]     0.214s save commit #8: /data/user/0/org.nx2a.t0100d0b01c4f4000/files/save.work swapped atomically into /data/user/0/org.nx2a.t0100d0b01c4f4000/files/save (0 save writes so far) (clone + swap 2970 us, since this transaction's first write 0 us)
+[dm]     0.218s save commit #9: /data/user/0/org.nx2a.t0100d0b01c4f4000/files/save.work swapped atomically into /data/user/0/org.nx2a.t0100d0b01c4f4000/files/save (0 save writes so far) (clone + swap 3068 us, since this transaction's first write 0 us)
+[dm]     0.220s save commit #10: /data/user/0/org.nx2a.t0100d0b01c4f4000/files/save.work swapped atomically into /data/user/0/org.nx2a.t0100d0b01c4f4000/files/save (0 save writes so far) (clone + swap 2784 us, since this transaction's first write 0 us)
+[dm]     0.223s save commit #11: /data/user/0/org.nx2a.t0100d0b01c4f4000/files/save.work swapped atomically into /data/user/0/org.nx2a.t0100d0b01c4f4000/files/save (0 save writes so far) (clone + swap 2903 us, since this transaction's first write 0 us)
+[dm]     0.227s save commit #12: /data/user/0/org.nx2a.t0100d0b01c4f4000/files/save.work swapped atomically into /data/user/0/org.nx2a.t0100d0b01c4f4000/files/save (0 save writes so far) (clone + swap 3231 us, since this transaction's first write 0 us)
+[dm]     0.230s save commit #13: /data/user/0/org.nx2a.t0100d0b01c4f4000/files/save.work swapped atomically into /data/user/0/org.nx2a.t0100d0b01c4f4000/files/save (0 save writes so far) (clone + swap 3208 us, since this transaction's first write 0 us)
+[dm]     0.233s save commit #14: /data/user/0/org.nx2a.t0100d0b01c4f4000/files/save.work swapped atomically into /data/user/0/org.nx2a.t0100d0b01c4f4000/files/save (0 save writes so far) (clone + swap 3113 us, since this transaction's first write 0 us)
+[dm]     0.236s save commit #15: /data/user/0/org.nx2a.t0100d0b01c4f4000/files/save.work swapped atomically into /data/user/0/org.nx2a.t0100d0b01c4f4000/files/save (0 save writes so far) (clone + swap 2989 us, since this transaction's first write 0 us)
+[dm]     0.239s save commit #16: /data/user/0/org.nx2a.t0100d0b01c4f4000/files/save.work swapped atomically into /data/user/0/org.nx2a.t0100d0b01c4f4000/files/save (0 save writes so far) (clone + swap 3026 us, since this transaction's first write 0 us)
+[dm]     0.242s save commit #17: /data/user/0/org.nx2a.t0100d0b01c4f4000/files/save.work swapped atomically into /data/user/0/org.nx2a.t0100d0b01c4f4000/files/save (0 save writes so far) (clone + swap 2993 us, since this transaction's first write 0 us)
+[dm]     0.242s vi::CreateLayer 1920x1080
+[dm]     0.242s vi::SetLayerCrop 0,0 1920x1080
+[dm]     0.242s oe::SetFocusHandlingMode 1 (focus notifications)
+[dm]     0.242s oe::SetPerformanceConfiguration mode=0 cfg=0x20004 (ignored)
+[dm]     0.242s oe::SetPerformanceConfiguration mode=1 cfg=0x10001 (ignored)
+[dm]     0.246s [nvn] window origin upper left (as D3D / Metal)
+[dm]     0.246s [nvn] depth mode near=0 (as D3D / Metal)
+[dm]     0.252s [vk] DM_VK_DRIVER: Turnip Adreno (TM) 740, Vulkan 1.4, driver version 0x6802003
+[dm]     0.252s [vk] Vulkan driver libvulkan.turnip.so through adrenotools, not the system's (/data/app/~~IrQ_8VgcG3bHlW6-5xan3Q==/org.nx2a.t0100d0b01c4f4000-Rip2GrolKfNOLVShMsHaoQ==/lib/arm64)
+[dm]     0.253s [vk] GPU Turnip Adreno (TM) 740 (vendor 0x5143, device 0x43050a01), Vulkan 1.4.354, driver 26.2.3 (0x6802003)
+[dm]     0.253s [vk] driver turnip (turnip Mesa driver, id 18); quirks: lrz_touch on, gs_split on
+[dm]     0.253s [vk] texel buffer alignment: uniform 64 B (single: yes), storage 64 B (single: yes), minTexelBufferOffsetAlignment 64 B
+[dm]     0.253s [vk] subgroups: size 128 (64-128), stages 0x3f, ops 0x6ff, quad all stages no, pinnable 0x30
+[dm]     0.253s [vk] robust access: buffer 1, buffer2 1, image 1, image2 1
+[dm]     0.264s front end: display rotation 90 degrees: motion axes follow it
+[dm]     0.264s hid: the device's motion moves player 1's six-axis sensor (gyroscope + accelerometer)
+[dm]     0.294s [vk] vk: loaded 8010565 pipeline-cache bytes for this device, driver and shader chain
+[dm]     0.294s [vk] Turnip Adreno (TM) 740, Vulkan 1.4, driver 0x6802003; timeline semaphores yes, BC yes, ASTC yes, geometry shaders yes, nullDescriptor yes, custom border colours yes, depth clip control yes, transform feedback yes; pipeline cache 8010565 bytes
+[dm]     0.295s [vk] hardware buffers: the CPU reads one at 47148 MB/s, malloc memory at 47040 MB/s
+[dm]     0.297s [vk] memory pool 0x783cb80000 +0x810000: zero-copy (zero-copy 8.1 MB, lazy 0.0 MB, copied 0.0 MB)
+[dm]     0.299s [vk] memory pool 0x783c363000 +0x810000: zero-copy (zero-copy 16.1 MB, lazy 0.0 MB, copied 0.0 MB)
+[dm]     0.301s [vk] memory pool 0x783bb52000 +0x810000: zero-copy (zero-copy 24.2 MB, lazy 0.0 MB, copied 0.0 MB)
+[dm]     0.303s [vk] memory pool 0x783b341000 +0x810000: zero-copy (zero-copy 32.2 MB, lazy 0.0 MB, copied 0.0 MB)
+[dm]     0.304s [vk] memory pool 0x783ab30000 +0x810000: zero-copy (zero-copy 40.3 MB, lazy 0.0 MB, copied 0.0 MB)
+[dm]     0.306s [vk] memory pool 0x783a31f000 +0x810000: zero-copy (zero-copy 48.4 MB, lazy 0.0 MB, copied 0.0 MB)
+[dm]     0.309s [vk] memory pool 0x7839b0e000 +0x810000: zero-copy (zero-copy 56.4 MB, lazy 0.0 MB, copied 0.0 MB)
+[dm]     0.311s [vk] memory pool 0x78392fd000 +0x810000: zero-copy (zero-copy 64.5 MB, lazy 0.0 MB, copied 0.0 MB)
+[dm]     0.311s [vk] queue raster origin: upper left (facing follows it)
+[dm]     0.313s [vk] memory pool 0x7838afc000 +0x800000: zero-copy (zero-copy 72.5 MB, lazy 0.0 MB, copied 0.0 MB)
+[dm]     0.315s [vk] memory pool 0x78382fb000 +0x800000: zero-copy (zero-copy 80.5 MB, lazy 0.0 MB, copied 0.0 MB)
+[dm]     0.317s [vk] memory pool 0x7837afa000 +0x800000: zero-copy (zero-copy 88.5 MB, lazy 0.0 MB, copied 0.0 MB)
+[dm]     0.322s [vk] memory pool 0x78361a0000 +0x1950000: zero-copy (zero-copy 113.8 MB, lazy 0.0 MB, copied 0.0 MB)
+[dm]     0.322s [nvn] window builder present interval 2 (from libmgs2.so+0xc8fe4)
+[dm]     0.322s [nvn] WindowInitialize swap chain 3 textures, interval 2, first 1920x1080 format 0x25
+[dm]     0.324s [vk] memory pool 0x7835920000 +0x870000: zero-copy (zero-copy 122.2 MB, lazy 0.0 MB, copied 0.0 MB)
+[dm]     0.327s [vk] memory pool 0x7834919000 +0x1000000: zero-copy (zero-copy 138.2 MB, lazy 0.0 MB, copied 0.0 MB)
+[dm]     0.331s [vk] memory pool 0x7833918000 +0x1000000: zero-copy (zero-copy 154.2 MB, lazy 0.0 MB, copied 0.0 MB)
+[dm]     0.335s [vk] memory pool 0x7832917000 +0x1000000: zero-copy (zero-copy 170.2 MB, lazy 0.0 MB, copied 0.0 MB)
+[dm]     0.348s [vk] memory pool 0x782e916000 +0x4000000: zero-copy (zero-copy 234.2 MB, lazy 0.0 MB, copied 0.0 MB)
+[dm]     0.350s [vk] prewarm: 2041 recorded pipelines on 3 threads
+[dm]     0.350s [vk] shader bundle /storage/emulated/0/Android/data/org.nx2a.t0100d0b01c4f4000/files/p2/shaders.dmsv: version 2, 998 shaders (998 zstd-compressed), 5.7 MB; SPIR-V 5.4 MB stored, 18.9 MB decompressed
+[dm]     0.350s [vk] compute pipelines made ahead: 0 of 0 compute shaders in 0 ms
+[dm]     0.350s [vk] passes: render pass objects with imageless framebuffers
+[dm]     0.352s [vk] shader ef4ad87185b508f3: variant for bindings 0 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.352s [vk] shader d94c86953e5c4527: variant for bindings 0x4 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.352s [vk] shader 15ff182c04c07ec4: variant for bindings 0 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.352s [vk] shader aebd301aef2b2aab: variant for bindings 0x4 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.353s [vk] shader 7047fc47fbf0deca: variant for bindings 0 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.353s [vk] shader 76c69df6cfe58161: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.353s [vk] shader 0e687d9efc9e50f5: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.353s [vk] memory pool 0x782d101000 +0x810000: zero-copy (zero-copy 242.3 MB, lazy 0.0 MB, copied 0.0 MB)
+[dm]     0.353s [vk] shader 2f4cc16c7f1a1e32: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.353s [vk] target 2048x24 format 9 (format-listed): 65536 bytes
+[dm]     0.353s [vk] shader b4d5360dedc5d2e2: variant for bindings 0 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.353s [vk] shader fcff0912eb84f7a4: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.354s [vk] shader 487e30e0985f2740: variant for bindings 0 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.354s [vk] shader 9115198e31eb4a23: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.354s [vk] shader f39640677b380808: variant for bindings 0 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.354s [vk] shader dd269e0f0e3c5a51: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.355s [vk] shader 088ae06f0ccb4200: variant for bindings 0 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.355s [vk] shader 305c0aca3f683634: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.355s [vk] shader faf6d49a872198c0: variant for bindings 0 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.355s [vk] shader fb25ed112c5275f2: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.356s [vk] shader af7d5703e8ffaf01: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.357s [vk] shader 415818ab9a5dd79c: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.357s [vk] shader 7db62ce85845fdac: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.357s [vk] shaders: 64 decompressed so far, 0.7 MB of SPIR-V in 2.5 ms
+[dm]     0.357s [vk] shader cd6cc2643bf699e1: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.357s [vk] shader 5e1ce4f39a2df31b: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.358s [vk] shader df969d1105647ccb: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.358s [vk] shader 5afee123ae4435ce: variant for bindings 0x10 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.358s [vk] memory pool 0x782c8f0000 +0x810000: zero-copy (zero-copy 250.4 MB, lazy 0.0 MB, copied 0.0 MB)
+[dm]     0.359s [vk] shader aae2621754ada071: variant for bindings 0 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.359s [vk] shader edbcfd5344bbf2be: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.360s [vk] shader ab9287151a99dbb6: variant for bindings 0 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.360s [vk] shader 0ab5f1e8ce253080: variant for bindings 0x10 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.360s [vk] shader fc2075ad398c0860: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.360s [vk] shader 3481c4639541d834: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.361s [vk] shader 4d308060c506ea01: variant for bindings 0 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.361s [vk] shader 9214ecd5bfcd93e5: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.361s [vk] shader 09aaf7943379d4a6: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.362s [vk] shader 06c1cf1e6ae270d0: variant for bindings 0 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.362s [vk] shader 3aca39d7cd9fccf2: variant for bindings 0x10 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.363s [vk] shader e4e145f59cb8ed98: variant for bindings 0 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.363s [vk] shader c0d75a96062bc231: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.364s [vk] shader 51401b9de76dc9bf: variant for bindings 0 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.364s [vk] shader d7e5c2938ccf695f: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.364s [vk] shader eb68fd43fb4566af: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.364s [vk] shader cf0fa1775741603d: variant for bindings 0x4 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.365s [vk] shader 25b833d62da6e349: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.366s [vk] shader a69dd5a067b6efcd: variant for bindings 0 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.366s [vk] shader 29bfdd2a4678790c: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.366s [vk] shader de00b88c08a12cba: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.366s [vk] shader 0380128136f41193: variant for bindings 0 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.366s [vk] shader b6d235c702ad27ea: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.367s [vk] shader 87ec09a0a629c918: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.367s [vk] shader 6dac71f592e92b4e: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.367s [vk] shader 85746b1e4a850a12: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.367s [vk] shader b46e7c0a900b5a27: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.368s [vk] shader 6acf524920fe7f9a: variant for bindings 0 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.368s [vk] shader 029fc421b4d81f8f: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.368s [vk] shader 5f4dd3548ae316ab: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.368s [vk] shader 85581413258dab8c: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.368s [vk] shader a9e44573b1a219db: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.369s [vk] shader 94e7c73209910caa: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.369s [vk] shaders: 128 decompressed so far, 1.8 MB of SPIR-V in 5.6 ms
+[dm]     0.370s [vk] shader 82ef5ba89b9f62df: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.370s [vk] shader 1fce59852fbff71d: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.370s [vk] shader 1d99ffc5420071ef: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.370s [vk] shader 13ca14a6cdede034: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.371s [vk] shader 5fe98ded5688121f: variant for bindings 0 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.371s [vk] shader 1c4bf81b8ceacac2: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.372s [vk] shader ded53dea97c44abc: variant for bindings 0 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.372s [vk] shader c584c1bb81be95c6: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.372s [vk] shader a245a6b2218930b7: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.372s [vk] shader a2ed50228ed053b3: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.372s [vk] shader 5313be89960ec9c0: variant for bindings 0x4 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.373s [vk] shader 537cdc40e61b5fe7: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.373s [vk] shader 8dad0dbb034022bc: variant for bindings 0 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.373s [vk] shader 7b6f9118404ee6f8: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.374s [vk] shader 906144dc21d981fd: variant for bindings 0 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.374s [vk] shader f7d17ed5b030c9ff: variant for bindings 0x10 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.375s [vk] shader ca91fcb19fd54a3a: variant for bindings 0 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.375s [vk] shader e32fd00545ea50d4: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.375s [vk] shader 6e66e95df512d032: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.375s [vk] 200 graphics pipelines
+[dm]     0.375s [vk] shader 2a618a3794f55d1f: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.376s [vk] shader 9781065e12f68f6a: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.376s [vk] shader 1e80deabd3de61a6: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.376s [vk] shader 0b99ebc620ac4fb7: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.376s [vk] shader ea51eac6efe68165: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.377s [vk] shader 0cff571d5053dffd: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.377s [vk] shader 9956a6afa3fcde14: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.377s [vk] shader 93e601d5e62125ed: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.378s [vk] shader 664f3a2c25c12eac: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.378s [vk] shader a6c503f32674f952: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.378s [vk] shader f6f0852133d96fe8: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.379s [vk] shader a75ed6082fd31ba9: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.379s [vk] shader 0eacbc4b7ac39396: variant for bindings 0 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.379s [vk] shader d7b7385ccece9b3e: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.379s [vk] shader ecc3e2bfca8afeec: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.380s [vk] shader 7b8a9df6a5a81009: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.380s [vk] shader 7cfad34347680de3: variant for bindings 0 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.380s [vk] shader 2e70e12a3094e082: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.381s [vk] shader 0ae2715944e4fde8: variant for bindings 0 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.381s [vk] shader 96618cd943c5e6e6: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.381s [vk] shader 7ff3384b219605b6: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.382s [vk] shader 121ce134ab849843: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.382s [vk] shader cebd86dcedb64dff: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.382s [vk] shader cc01f3528173a80e: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.382s [vk] shader 53b5df22df13a702: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.383s [vk] shader dd7a8cecb391bc74: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.383s [vk] shader 88deafc3ba09767c: variant for bindings 0x10 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.383s [vk] shader 690ff4a8e4dbce15: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.383s [vk] shader 3c36660ac44beabf: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.384s [vk] shader 18fa560a9f8264c2: variant for bindings 0x10 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.384s [vk] shader 893ee0cd272c96dd: variant for bindings 0x10 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.384s [vk] shader ef1dd0c67388a4bf: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.384s [vk] shader a55a40141c8be9a8: variant for bindings 0 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.385s [vk] shader 3c42ac8c72d0ed58: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.385s [vk] shader 17beb58d15d0fade: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.385s [vk] shader 2add865a28858663: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.385s [vk] shader 0d0f443372a8171d: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.385s [vk] shader bbe4306e2b03dcaa: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.386s [vk] shader 1a9e8725c5d8976a: variant for bindings 0 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.386s [vk] shader e6a8c6f4f8470aa2: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.386s [vk] shader 149824d0d39a8fed: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.386s [vk] shader 89cb887373dfcc84: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.387s [vk] shader 01f96e528af4303a: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.387s [vk] shader 2fb97e9b1b2579d9: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.387s [vk] shader 8c18f423a67eec29: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.388s [vk] shader 559dd073a9e9739f: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.388s [vk] shader cbe759233eaba2ea: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.388s [vk] shader c45ac9f0f1527f7d: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.388s [vk] shader 4ad55dc74f1fb686: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.389s [vk] shader 9be1fa3f50c2aa37: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.389s [vk] shader 096f60c1cad96c75: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.389s [vk] shaders: 256 decompressed so far, 4.4 MB of SPIR-V in 12.4 ms
+[dm]     0.389s [vk] shader a330c45f7c8939c2: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.389s [vk] shader 03438aad0ad4b12d: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.390s [vk] shader 1e987bcef54f6614: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.390s [vk] 400 graphics pipelines
+[dm]     0.390s [vk] shader 93edadd28b465d53: variant for bindings 0 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.390s [vk] shader d6e39e8ad7c5f160: variant for bindings 0x10 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.391s [vk] shader b011cf524833f1e5: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.391s [vk] shader 05d22d308ce6b3cb: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.391s [vk] shader e49a01d4723b4d4d: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.392s [vk] shader d27771fd22669c62: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.392s [vk] shader 77648242de62aa53: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.392s [vk] shader 7ae8c7474be91d4b: variant for bindings 0x4 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.392s [vk] shader 1194144b31cdd040: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.392s [vk] shader 10b7dad59e82ace4: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.393s [vk] shader 07ac0fc2796da704: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.393s [vk] shader 75e35499726a8894: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.393s [vk] shader d9be7d74b0b33efb: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.393s [vk] shader e73488a81b6d4b6d: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.393s [vk] shader 0fe4a3a4772c4b02: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.394s [vk] shader 5a3df50752ee055e: variant for bindings 0 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.394s [vk] shader 093398aed5627932: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.394s [vk] shader 780e9cd5657f6b96: variant for bindings 0 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.394s [vk] shader 5d314831b3f3a667: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.395s [vk] shader c1a11c1c71f193e7: variant for bindings 0 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.396s [vk] shader 63594610a6107878: variant for bindings 0 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.396s [vk] shader 8bb75913e0741fc5: variant for bindings 0 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.396s [vk] shader b4403c352a9634ba: variant for bindings 0 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.396s [vk] shader d6a9fd913b6edd27: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.397s [vk] shader 2ac08ba695903aec: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.397s [vk] shader ce9ceedfc7f9dd95: variant for bindings 0x4 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.397s [vk] prewarm: 500 of 2041 pipelines
+[dm]     0.397s [vk] shader bb52c89d47231405: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.398s [vk] shader 61f160b865bc98f1: variant for bindings 0 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.398s [vk] shader f5c2f02f43b36154: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.398s [vk] shader 6f9a919caedab614: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.399s [vk] shader e952ebe3dc88902d: variant for bindings 0 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.399s [vk] shader e8174a7879686fc0: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.399s [vk] shader a25ebc76198bc46b: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.399s [vk] shader 97acf030b5802769: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.399s [vk] shader ee5ed4da1bddacc2: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.400s [vk] shader 99607f93b37c5063: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.400s [vk] shader 15f4cac1ae91e50a: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.400s [vk] shader 8be18c4b28896a51: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.400s [vk] shader f4af14b33d38af18: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.400s [vk] shader 76f57e473e45d653: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.401s [vk] 600 graphics pipelines
+[dm]     0.401s [vk] shader 42865904a641471e: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.401s [vk] shader e4524516bd24c5b2: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.401s [vk] shader cc7fe94b5235360f: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.402s [vk] shader 120d6ba3863f7eda: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.402s [vk] shader 00e0a3e5ded996e5: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.403s [vk] shader 6819dbd90bdabd49: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.403s [vk] shader 7e16ef868acfb7d8: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.403s [vk] shader 73e5f0c2cd165f0d: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.404s [vk] shader af2c274b6ea6b1b1: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.404s [vk] shader 2589429b00d20475: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.404s [vk] shader e20d36db873f30ec: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.404s [vk] shader d154e336da033990: variant for bindings 0 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.405s [vk] shader 0dde51e241a9c627: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.405s [vk] shader 91017938ddc7f8dd: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.405s [vk] shader 9f1254d1eb8da25e: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.405s [vk] shader 18e2a7d2ff63f973: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.406s [vk] shader fd9b0de245d69eee: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.406s [vk] shader be2604e334d1e5c4: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.406s [vk] shader 3423303af9bf3318: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.407s [vk] shader 14dfa9ebf4db79ce: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.407s [vk] shader 48fcb7b9f74a3b0a: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.407s [vk] shader 815265887a4715dd: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.407s [vk] shader 762d345482630947: variant for bindings 0x10 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.408s [vk] shader f08d1c8943bbc488: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.408s [vk] shader 1125eaba6c36f33e: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.408s [vk] shader 80b3e27484da5203: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.409s [vk] shader 97e66f4f0514a5ed: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.409s [vk] shader 105294ddd67ab31a: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.409s [vk] shader 8544c5173582d51e: variant for bindings 0x10 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.409s [vk] shader e2e383ea987da814: variant for bindings 0 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.410s [vk] shader f518e07b4fdd6e8c: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.410s [vk] shader 7aed1474f21cbbe0: variant for bindings 0 (uint texels) 0 (int texels), outputs added 0, fragment depth written 1, dual source 0
+[dm]     0.411s [vk] shader 5194f2f47e52c8b1: variant for bindings 0 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.411s [vk] shader 752d6638b3ca8339: variant for bindings 0x10 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.411s [vk] shader 3545a0d4fd8c6f93: variant for bindings 0 (uint texels) 0 (int texels), outputs added 0, fragment depth written 1, dual source 0
+[dm]     0.411s [vk] shader 863b2c230db6e9dc: variant for bindings 0 (uint texels) 0 (int texels), outputs added 0, fragment depth written 1, dual source 0
+[dm]     0.411s [vk] shader 71297888b1e8a2ba: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.411s [vk] shader 2573ec1ed62fb09f: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.412s [vk] shader d4439845b0a489de: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.412s [vk] shader db427e44cd94123b: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.412s [vk] 800 graphics pipelines
+[dm]     0.412s [vk] shader 221350753e52f95c: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.412s [vk] shader 2393266bbb40444a: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.412s [vk] shader 0a1fe0bec6963689: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.413s [vk] shader f8c94cd1336b5b3d: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.413s [vk] shader d7cf466486b8117e: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.413s [vk] shader 2fa7c31814183485: variant for bindings 0 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.413s [vk] shader 846ae34f39f39b31: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.414s [vk] shader 4ed49a51e78e7029: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.414s [vk] shader c941eee400f26afd: variant for bindings 0x10 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.414s [vk] shader 837b8062d9f433fd: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.415s [vk] shader db9b7224e8076d87: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.415s [vk] shader ec497e705d38fe6f: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.415s [vk] shader 9276a51b1934e1f4: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.415s [vk] shader 7e8def2d286b144f: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.416s [vk] shader ef8c1d4371eef1d6: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.416s [vk] shader 86af274630110d20: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.416s [vk] shader 3ea862740b204210: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.416s [vk] shader b932e6d6639e1f2b: variant for bindings 0 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.416s [vk] shader e75f66c3a87b0c80: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.417s [vk] shader 14c934199154e170: variant for bindings 0 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.417s [vk] shader 3f43b209c424d202: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.417s [vk] shader 02cee19b42fee87e: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.417s [vk] shader 119371dc29820ce1: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.417s [vk] shader 66d4dfc6079beec2: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.417s [vk] shader c47951e51c1c822a: variant for bindings 0x4 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.418s [vk] shader 4f71f2d7de881d1b: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.418s [vk] shader 945ef39c73150458: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.418s [vk] shader d5d015425279b515: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.418s [vk] shader 4d32262e3a7401cb: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.419s [vk] shader 6e98b3e4c0dc3cf1: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.419s [vk] shader dd543bc937bd5ad6: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.419s [vk] shader 313b01f839e33dbb: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.419s [vk] shader d3049b4bda180999: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.419s [vk] shader c9dd2493f1e70352: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.420s [vk] shader bb96d188757f8b64: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.420s [vk] shader ae32656d3f7f3ec4: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.420s [vk] shader 6f2daed68207b11e: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.420s [vk] 1000 graphics pipelines
+[dm]     0.420s [vk] prewarm: 1000 of 2041 pipelines
+[dm]     0.421s [vk] shader e65beb6c660380ac: variant for bindings 0x4 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.421s [vk] shader 4b3a6fb18a4ee4ab: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.421s [vk] shader e4ca0d7bcfb01373: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.421s [vk] shader 3e3dfa5d7d03fc54: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.422s [vk] shader 640699551b203339: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.422s [vk] shader 78f9f3ede96de7ba: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.422s [vk] shader db9ccf17d483cbd4: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.422s [vk] shader 937dab4b01c5c489: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.424s [vk] shader 09d073eaa8b3303f: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.424s [vk] shader 11596f7b7ebb18e5: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.424s [vk] shader 6cca9622e27b9e39: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.424s [vk] shader 605022732a107735: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.425s [vk] shader 45fd5b3175545294: variant for bindings 0x10 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.425s [vk] shader 80961616f1d73f42: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.425s [vk] shader f2d7cae1a37d2540: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.425s [vk] shader a511b1efa98ea862: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.426s [vk] shader fab449255a585d66: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.426s [vk] shader 3f7be20a85c7c612: variant for bindings 0x10 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.426s [vk] shader 144043158a229c14: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.426s [vk] shaders: 512 decompressed so far, 9.5 MB of SPIR-V in 22.8 ms
+[dm]     0.427s [vk] shader 3b676a8acf802c96: variant for bindings 0x10 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.427s [vk] shader dd3134aeb329920d: variant for bindings 0x10 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.427s [vk] shader ab242e209e63fff9: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.427s [vk] 1200 graphics pipelines
+[dm]     0.427s [vk] shader a3658382a28eea8a: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.428s [vk] shader 74cdd1390bb997ed: variant for bindings 0x10 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.428s [vk] shader 2021e362180dd732: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.428s [vk] shader bde2c758200cb165: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.429s [vk] shader 548a668c89039b18: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.429s [vk] shader 8358aa5c3942965d: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.429s [vk] shader 0dfa78acd1075577: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.429s [vk] shader 1c8a27ccb7633e21: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.430s [vk] shader b24bc3852cef5ad0: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.430s [vk] shader 87245f0203460c17: variant for bindings 0x10 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.430s [vk] shader ba226ef63acfdce7: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.430s [vk] shader cdae2320fee32662: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.431s [vk] shader 8f575ef77cc33172: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.431s [vk] shader a2ea53c64f9a0365: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.431s [vk] shader 50942951f92bf2b0: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.431s [vk] shader 9e47c8fa38304499: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.432s [vk] shader c3d4c3e46e5788d8: variant for bindings 0x4 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.432s [vk] shader fb5b222bafa2e056: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.433s [vk] shader 333f18369684e6f7: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.433s [vk] shader 367df5b7fa6a65cc: variant for bindings 0x10 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.433s [vk] shader cc8dd4fd2c7debe7: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.433s [vk] 1400 graphics pipelines
+[dm]     0.434s [vk] shader 11c63d417009369d: variant for bindings 0 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.434s [vk] shader dce4b628b9e1af61: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.434s [vk] shader 99d009447e062085: variant for bindings 0 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.435s [vk] shader 35734a02418a1076: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.435s [vk] shader 76eaa57e2f880804: variant for bindings 0 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.435s [vk] shader 063936b9844a570c: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.435s [vk] shader 929d553e7138170b: variant for bindings 0 (uint texels) 0 (int texels), outputs added 0xc4, fragment depth written 0, dual source 0
+[dm]     0.436s [vk] shader 08302815c8a0f435: variant for bindings 0x10 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.436s [vk] shader 8fcbba61c5030745: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.436s [vk] shader 137fb24c95bafd3a: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.436s [vk] shader a5dd346db39956f2: variant for bindings 0 (uint texels) 0 (int texels), outputs added 0, fragment depth written 1, dual source 0
+[dm]     0.437s [vk] shader 81b63ef1c512d9ff: variant for bindings 0 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.437s [vk] shader 50ddec871ed40db1: variant for bindings 0 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.437s [vk] shader df7cd6f679cc71a6: variant for bindings 0x10 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.438s [vk] shader d83b0ac1cd3b66bd: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.438s [vk] prewarm: 1500 of 2041 pipelines
+[dm]     0.438s [vk] shader 7db62ce85845fdac: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 1, dual source 0
+[dm]     0.438s [vk] shader c706045161d148ed: variant for bindings 0 (uint texels) 0 (int texels), outputs added 0, fragment depth written 1, dual source 0
+[dm]     0.438s [vk] shader ecb9c1b78041e707: variant for bindings 0 (uint texels) 0 (int texels), outputs added 0, fragment depth written 1, dual source 0
+[dm]     0.440s [vk] shader 4745b7bb5ec57e68: variant for bindings 0 (uint texels) 0 (int texels), outputs added 0, fragment depth written 1, dual source 0
+[dm]     0.440s [vk] shader bf53d8c7692315fe: variant for bindings 0 (uint texels) 0 (int texels), outputs added 0, fragment depth written 1, dual source 0
+[dm]     0.440s [vk] shader 903cf40180caac22: variant for bindings 0 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.440s [vk] shader 6b70e048e4770855: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.440s [vk] shader c8354c70af57d545: variant for bindings 0x4 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.441s [vk] shader 6d7d2251b8d98384: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.441s [vk] shader 2e60212728cd6a62: variant for bindings 0 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.441s [vk] shader 19f24d158186d211: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.441s [vk] 1600 graphics pipelines
+[dm]     0.442s [vk] shader a8e3deb7b285b2ff: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.442s [vk] shader 680257831c97b13e: variant for bindings 0 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.442s [vk] shader c2d8563f4728863c: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.442s [vk] shader ef6d2508a201b54c: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.443s [vk] shader 74294a5e93f21781: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.443s [vk] shader c89f6a5709dce9f6: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.443s [vk] shader c16a73e7e1ba6738: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.443s [vk] shader fa5c06093efc1f5c: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.444s [vk] shader 9f89f2404091aa98: variant for bindings 0x10 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.445s [vk] shader 4bd04a825d041900: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.445s [vk] shader 6f12bd0e54d59673: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.445s [vk] shader fcf304648ac3a3a2: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.446s [vk] shader ab39f69f4f684075: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.446s [vk] shader 140a4ce7bf10c4de: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.446s [vk] shader 0eed149e33e98f90: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.447s [vk] shader c6bf24a6fa022385: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.447s [vk] shader 9f6d0f717552d924: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.447s [vk] shader c74304b75f3d0c6b: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.447s [vk] 1800 graphics pipelines
+[dm]     0.448s [vk] shader 6386c7c726966e31: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.448s [vk] shader fd35f74bc4af4c90: variant for bindings 0x10 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.449s [vk] shader 24d742f8a2702e4b: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.449s [vk] shader c9743dd8622f1f90: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.449s [vk] shader 91fd840d725939d0: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.450s [vk] shader 0ed3175dea4355da: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.450s [vk] shader 235453f41fc5d5b8: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.450s [vk] shader 4514d8d6729bfd03: variant for bindings 0x10 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.450s [vk] shader 2be17a81328de1eb: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.451s [vk] shader 1782952aa90bf73e: variant for bindings 0x10 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.451s [vk] shader 40fa77952a946deb: variant for bindings 0 (uint texels) 0 (int texels), outputs added 0, fragment depth written 1, dual source 0
+[dm]     0.451s [vk] shader 6a1654a5be1c43e8: variant for bindings 0 (uint texels) 0 (int texels), outputs added 0, fragment depth written 1, dual source 0
+[dm]     0.451s [vk] shader b011cf524833f1e5: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 1, dual source 0
+[dm]     0.451s [vk] shader fa61de91288acc5c: variant for bindings 0 (uint texels) 0 (int texels), outputs added 0, fragment depth written 1, dual source 0
+[dm]     0.451s [vk] shader 13ca14a6cdede034: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 1, dual source 0
+[dm]     0.451s [vk] shader 84f4ab11026d02a3: variant for bindings 0 (uint texels) 0 (int texels), outputs added 0, fragment depth written 1, dual source 0
+[dm]     0.451s [vk] shader 7477b3d94addd81b: variant for bindings 0x4 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.451s [vk] shader b61a257420883817: variant for bindings 0 (uint texels) 0 (int texels), outputs added 0, fragment depth written 1, dual source 0
+[dm]     0.451s [vk] shader 24634814bca8b15c: variant for bindings 0 (uint texels) 0 (int texels), outputs added 0, fragment depth written 1, dual source 0
+[dm]     0.452s [vk] shader b12d525dadb5fe4b: variant for bindings 0 (uint texels) 0 (int texels), outputs added 0, fragment depth written 1, dual source 0
+[dm]     0.452s [vk] shader aeb480b49b1b2fa7: variant for bindings 0 (uint texels) 0 (int texels), outputs added 0, fragment depth written 1, dual source 0
+[dm]     0.452s [vk] shader 8f98873ec4d2a2c6: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.452s [vk] 2000 graphics pipelines
+[dm]     0.452s [vk] prewarm: 2000 of 2041 pipelines
+[dm]     0.452s [vk] shader 5f6dd9daca62113a: variant for bindings 0x8 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.453s [vk] shader 4ba91735f868a1ea: variant for bindings 0x10 (uint texels) 0 (int texels), outputs added 0, fragment depth written 0, dual source 0
+[dm]     0.453s [vk] prewarm: 2041 of 2041 pipelines
+[dm]     0.513s hid supported controller styles 0x7
+[dm]     0.513s hid supported controller ids 0x107 (bit n: No n+1, bit 8 Handheld, bit 9 Other)
+[dm]     0.626s audren: work buffer guest 0x19000, local CPU/manual renderer 0x1c000
+[dm]     0.626s MGS4: device paced renderer 1
+[dm]     0.626s audren: OpenAudioRenderer rate 48000 samples per frame 240 mix buffers 6 submixes 0 voices 32 sinks 1 effects 0 splitters 0 (original device 0 mode 0 → CPU / manual) work buffer 0x77a2872000+0x19000
+[dm]     0.626s audren: host backs local renderer work buffer 0xb400007b39fab000+0x1c000
+[dm]     0.626s audio #0 OpenAudioOut AudioRenderer channels 2 real output, no release event (the game polls) (call site host)
+[dm]     0.626s audio #0 Start (call site host)
+[dm]     0.651s audren: render thread started (4 buffers in flight, paced by the output)
+[dm]     0.651s audren: AudioRenderSystem at AudioRendererImpl+0x60
+[dm]     0.651s audren: AudioRenderSystem in the SDK 16 layout (update lock SdkMutexType at +0x208)
+[dm]     0.651s audren: first-frame commands 9, by command ID:  7×6 14×1 19×1 24×1
+[dm]     0.651s audren: DeviceSink inputs 6 (0 1 …) rate 48000 samples per frame 240 mix buffer 0xb400007b39fab000 upsample buffer 0xb400007b39fab000
+[dm]     0.651s audio #1 OpenAudioOut (default) channels 6 real output (call site main+0x2241d8)
+[dm]     0.651s audio #1 Start (call site main+0x2242f0)
+[dm]     0.698s [vk] memory pool 0x7813e70000 +0x870000: zero-copy (zero-copy 258.8 MB, lazy 0.0 MB, copied 0.0 MB)
+[dm]     0.700s [vk] memory pool 0x78135fe000 +0x870000: zero-copy (zero-copy 267.2 MB, lazy 0.0 MB, copied 0.0 MB)
+[dm]     0.704s [vk] memory pool 0x7812510000 +0x10e0000: zero-copy (zero-copy 284.1 MB, lazy 0.0 MB, copied 0.0 MB)
+[dm]     0.708s [vk] memory pool 0x781142d000 +0x10e0000: zero-copy (zero-copy 301.0 MB, lazy 0.0 MB, copied 0.0 MB)
+[dm]     0.711s [vk] memory pool 0x7810bb0000 +0x870000: zero-copy (zero-copy 309.4 MB, lazy 0.0 MB, copied 0.0 MB)
+[dm]     0.771s [nvn] present tick 60 Hz, interval mode game (original semantics) (game profile present_interval; present interval set by the game 2; window, fixed 60 Hz)
+[dm]     0.771s [nvn] present thread time-constraint policy (period 33.333 ms, computation 2.000 ms) failed to set
+[dm]     0.771s [vk] target 1024x1024 format 44 (format-listed): 4210688 bytes
+[dm]     0.771s [vk] target 1920x1080 format 129 (format-listed): 8564736 bytes
+[dm]     0.772s [vk] target 3840x1080 format 129 (format-listed): 17096704 bytes
+[dm]     0.773s [vk] target 512x512 format 129 (format-listed): 1081344 bytes
+[dm]     0.774s [vk] target 1920x1080 format 37 (format-listed): 8392704 bytes
+[dm]     0.775s [vk] target 1920x1080 format 37 (format-listed): 8392704 bytes
+[dm]     0.775s [vk] target 1920x1080 format 37 (format-listed): 8392704 bytes
+[dm]     0.776s [vk] target 3840x1080 format 37 (format-listed): 16781312 bytes
+[dm]     0.776s [vk] target 1920x1080 format 37 (format-listed): 8392704 bytes
+[dm]     0.777s [vk] target 1920x1080 format 97 (format-listed): 16781312 bytes
+[dm]     0.777s [vk] target 1920x1080 format 100 (format-listed): 8392704 bytes
+[dm]     0.778s [vk] target 1920x1080 format 37 (format-listed): 8392704 bytes
+[dm]     0.778s [vk] target 960x540 format 37 (format-listed): 2101248 bytes
+[dm]     0.778s [vk] target 960x540 format 100 (format-listed): 2101248 bytes
+[dm]     0.778s [vk] target 512x512 format 37 (format-listed): 1056768 bytes
+[dm]     0.797s [perf] ADPF session open (target 33.33 ms, thread 17305; GPU time not reported, load increases not signalled)
+[dm]     0.798s [nvn] init 0: 137 functions 4930 calls | DeviceBuilderSetDefaults=1 DeviceBuilderSetFlags=1 DeviceInitialize=1 DeviceGetProcAddress=1068 DeviceGetInteger=28 DeviceSetWindowOriginMode=1 DeviceSetDepthMode=1 DeviceRegisterFastClearColor=4 DeviceRegisterFastClearDepth=1 DeviceGetTimestampInNanoseconds=6 DeviceGetSeparateTextureHandle=48 DeviceGetSeparateSamplerHandle=48 QueueBuilderSetDevice=1 QueueBuilderSetDefaults=1 QueueBuilderSetCommandMemorySize=1 QueueBuilderSetComputeMemorySize=1 QueueBuilderSetControlMemorySize=1 QueueBuilderSetQueueMemory=1 QueueBuilderGetMemorySize=1 QueueInitialize=1 QueueSubmitCommands=5 QueueFlush=5 QueuePresentTexture=1 WindowBuilderSetDevice=1 WindowBuilderSetDefaults=1 WindowBuilderSetNativeWindow=1 WindowBuilderSetTextures=1 WindowBuilderSetPresentInterval=1 WindowInitialize=1 WindowAcquireTexture=1 ProgramInitialize=161 ProgramSetShaders=161 MemoryPoolBuilderSetDevice=48 MemoryPoolBuilderSetDefaults=48 MemoryPoolBuilderSetStorage=48 MemoryPoolBuilderSetFlags=48 MemoryPoolInitialize=48 MemoryPoolGetBufferAddress=48 TexturePoolInitialize=1 TexturePoolRegisterTexture=46 SamplerPoolInitialize=1 SamplerPoolRegisterSamplerBuilder=4 TextureBuilderSetDevice=48 TextureBuilderSetDefaults=48 TextureBuilderSetFlags=42 TextureBuilderSetTarget=48 TextureBuilderSetWidth=46 TextureBuilderSetHeight=46 TextureBuilderSetDepth=46 TextureBuilderSetSize2D=2 TextureBuilderSetLevels=46 TextureBuilderSetFormat=48 TextureBuilderSetSamples=47 TextureBuilderGetStorageSize=48 TextureBuilderGetStorageAlignment=48 TextureBuilderSetStorage=50 TextureViewSetDefaults=49 TextureViewSetLevels=49 TextureViewSetLayers=49 TextureViewSetFormat=3 TextureViewSetTarget=3 TextureInitialize=50 TextureReadTexels=1 SamplerBuilderSetDevice=4 SamplerBuilderSetDefaults=4 SamplerBuilderSetMinMagFilter=4 SamplerBuilderSetWrapMode=4 SamplerBuilderSetLodClamp=4 SamplerBuilderSetLodBias=4 SamplerBuilderSetCompare=4 SamplerBuilderSetBorderColor=4 SamplerBuilderSetMaxAnisotropy=4 BlendStateSetDefaults=61 BlendStateSetBlendTarget=61 BlendStateSetBlendFunc=61 BlendStateSetBlendEquation=61 ColorStateSetDefaults=61 ColorStateSetBlendEnable=61 ChannelMaskStateSetDefaults=61 ChannelMaskStateSetChannelMask=61 PolygonStateSetCullFace=60 PolygonStateSetFrontFace=60 PolygonStateSetPolygonMode=60 DepthStencilStateSetDepthTestEnable=60 DepthStencilStateSetDepthWriteEnable=60 DepthStencilStateSetDepthFunc=60 DepthStencilStateSetStencilTestEnable=60 DepthStencilStateSetStencilFunc=120 DepthStencilStateSetStencilOp=120 VertexAttribStateSetDefaults=31 VertexAttribStateSetFormat=31 VertexAttribStateSetStreamIndex=31 VertexStreamStateSetStride=13 VertexStreamStateSetDivisor=13 CommandBufferInitialize=3 CommandBufferAddCommandMemory=6 CommandBufferAddControlMemory=6 CommandBufferBeginRecording=6 CommandBufferEndRecording=5 CommandBufferBindBlendState=61 CommandBufferBindChannelMaskState=61 CommandBufferBindColorState=61 CommandBufferBindPolygonState=60 CommandBufferBindDepthStencilState=60 CommandBufferBindVertexAttribState=10 CommandBufferBindVertexStreamState=10 CommandBufferBindProgram=60 CommandBufferBindVertexBuffers=22 CommandBufferBindUniformBuffer=60 CommandBufferSetPrimitiveRestart=1 CommandBufferDrawArrays=22 CommandBufferClearColor=7 CommandBufferClearDepthStencil=4 CommandBufferSetViewport=30 CommandBufferSetScissor=30 CommandBufferBindSeparateTextures=30 CommandBufferBindSeparateSamplers=30 CommandBufferSetStencilRef=60 CommandBufferCopyBufferToTexture=46 CommandBufferCopyTextureToTexture=1 CommandBufferCopyBufferToBuffer=10 CommandBufferReportCounter=70 CommandBufferSetRenderTargets=25 CommandBufferBarrier=19 CommandBufferSetTexturePool=1 CommandBufferSetSamplerPool=1 SyncInitialize=4 QueueFenceSync=5 SyncWait=6 QueueWaitSync=1 EventBuilderSetDefaults=1 EventBuilderSetStorage=1 EventInitialize=1 EventGetValue=10 EventSignal=1 CommandBufferSignalEvent=5 CommandBufferSetZCullZF32CompressionEnable=1
+[dm]     0.801s [vk] swapchain 1080x1920 format 37, 4 images, pre-rotated (transform 0x2; the window 1920x1080)
+[dm]     0.803s [nvn] frame 1: 62 functions 1775 calls | DeviceGetTimestampInNanoseconds=2 DeviceGetSeparateTextureHandle=26 DeviceGetSeparateSamplerHandle=26 QueueSubmitCommands=1 QueueFlush=1 QueuePresentTexture=1 WindowAcquireTexture=1 TextureViewSetDefaults=3 TextureViewSetLevels=3 TextureViewSetLayers=3 TextureViewSetFormat=3 TextureViewSetTarget=3 TextureReadTexels=1 BlendStateSetDefaults=53 BlendStateSetBlendTarget=53 BlendStateSetBlendFunc=53 BlendStateSetBlendEquation=53 ColorStateSetDefaults=53 ColorStateSetBlendEnable=53 ChannelMaskStateSetDefaults=53 ChannelMaskStateSetChannelMask=53 PolygonStateSetCullFace=52 PolygonStateSetFrontFace=52 PolygonStateSetPolygonMode=52 DepthStencilStateSetDepthTestEnable=52 DepthStencilStateSetDepthWriteEnable=52 DepthStencilStateSetDepthFunc=52 DepthStencilStateSetStencilTestEnable=52 DepthStencilStateSetStencilFunc=104 DepthStencilStateSetStencilOp=104 CommandBufferAddCommandMemory=1 CommandBufferAddControlMemory=1 CommandBufferBeginRecording=1 CommandBufferEndRecording=1 CommandBufferBindBlendState=53 CommandBufferBindChannelMaskState=53 CommandBufferBindColorState=53 CommandBufferBindPolygonState=52 CommandBufferBindDepthStencilState=52 CommandBufferBindVertexAttribState=10 CommandBufferBindVertexStreamState=10 CommandBufferBindProgram=52 CommandBufferBindVertexBuffers=22 CommandBufferBindUniformBuffer=52 CommandBufferDrawArrays=22 CommandBufferClearColor=3 CommandBufferClearDepthStencil=4 CommandBufferSetViewport=26 CommandBufferSetScissor=26 CommandBufferBindSeparateTextures=26 CommandBufferBindSeparateSamplers=26 CommandBufferSetStencilRef=52 CommandBufferCopyTextureToTexture=1 CommandBufferCopyBufferToBuffer=2 CommandBufferReportCounter=54 CommandBufferSetRenderTargets=24 CommandBufferBarrier=19 QueueFenceSync=1 SyncWait=2 QueueWaitSync=1 EventGetValue=2 CommandBufferSignalEvent=1
+[dm]     0.804s [vk] mid603: 1920x1080 frame to a 160x90 picture (motion field)
+[dm]     0.804s [overlay] window 1920x1080: the tablet layout
+[dm]     0.815s [overlay] gamepad theme, tablet layout: 40 sprites, atlas 2048x804
+[dm]     0.817s [overlay] window 1920x1080, density 369 dpi: face buttons 6.7 mm, controls x1.20
+[dm]     0.859s [vk] [perf] display timing: refresh 16.667 ms
+[dm]     0.859s [vk] [mgs-425] early=1 display_support=1
+[dm]     0.860s [vk] [mid603] generated 1 input=1920x1080
+[dm]     0.887s [perf] window frame rate 60 fps
+[dm]     0.887s [nvn] frame 2: 63 functions 1847 calls | DeviceGetTimestampInNanoseconds=62 DeviceGetSeparateTextureHandle=26 DeviceGetSeparateSamplerHandle=26 QueueSubmitCommands=1 QueueFlush=1 QueuePresentTexture=1 WindowAcquireTexture=1 MemoryPoolFinalize=12 TextureViewSetDefaults=3 TextureViewSetLevels=3 TextureViewSetLayers=3 TextureViewSetFormat=3 TextureViewSetTarget=3 TextureReadTexels=1 BlendStateSetDefaults=53 BlendStateSetBlendTarget=53 BlendStateSetBlendFunc=53 BlendStateSetBlendEquation=53 ColorStateSetDefaults=53 ColorStateSetBlendEnable=53 ChannelMaskStateSetDefaults=53 ChannelMaskStateSetChannelMask=53 PolygonStateSetCullFace=52 PolygonStateSetFrontFace=52 PolygonStateSetPolygonMode=52 DepthStencilStateSetDepthTestEnable=52 DepthStencilStateSetDepthWriteEnable=52 DepthStencilStateSetDepthFunc=52 DepthStencilStateSetStencilTestEnable=52 DepthStencilStateSetStencilFunc=104 DepthStencilStateSetStencilOp=104 CommandBufferAddCommandMemory=1 CommandBufferAddControlMemory=1 CommandBufferBeginRecording=1 CommandBufferEndRecording=1 CommandBufferBindBlendState=53 CommandBufferBindChannelMaskState=53 CommandBufferBindColorState=53 CommandBufferBindPolygonState=52 CommandBufferBindDepthStencilState=52 CommandBufferBindVertexAttribState=10 CommandBufferBindVertexStreamState=10 CommandBufferBindProgram=52 CommandBufferBindVertexBuffers=22 CommandBufferBindUniformBuffer=52 CommandBufferDrawArrays=22 CommandBufferClearColor=3 CommandBufferClearDepthStencil=4 CommandBufferSetViewport=26 CommandBufferSetScissor=26 CommandBufferBindSeparateTextures=26 CommandBufferBindSeparateSamplers=26 CommandBufferSetStencilRef=52 CommandBufferCopyTextureToTexture=1 CommandBufferCopyBufferToBuffer=2 CommandBufferReportCounter=54 CommandBufferSetRenderTargets=24 CommandBufferBarrier=19 QueueFenceSync=1 SyncWait=2 QueueWaitSync=1 EventGetValue=2 CommandBufferSignalEvent=1
+[dm]     0.891s [nvn] frame 3: 62 functions 1827 calls | DeviceGetTimestampInNanoseconds=54 DeviceGetSeparateTextureHandle=26 DeviceGetSeparateSamplerHandle=26 QueueSubmitCommands=1 QueueFlush=1 QueuePresentTexture=1 WindowAcquireTexture=1 TextureViewSetDefaults=3 TextureViewSetLevels=3 TextureViewSetLayers=3 TextureViewSetFormat=3 TextureViewSetTarget=3 TextureReadTexels=1 BlendStateSetDefaults=53 BlendStateSetBlendTarget=53 BlendStateSetBlendFunc=53 BlendStateSetBlendEquation=53 ColorStateSetDefaults=53 ColorStateSetBlendEnable=53 ChannelMaskStateSetDefaults=53 ChannelMaskStateSetChannelMask=53 PolygonStateSetCullFace=52 PolygonStateSetFrontFace=52 PolygonStateSetPolygonMode=52 DepthStencilStateSetDepthTestEnable=52 DepthStencilStateSetDepthWriteEnable=52 DepthStencilStateSetDepthFunc=52 DepthStencilStateSetStencilTestEnable=52 DepthStencilStateSetStencilFunc=104 DepthStencilStateSetStencilOp=104 CommandBufferAddCommandMemory=1 CommandBufferAddControlMemory=1 CommandBufferBeginRecording=1 CommandBufferEndRecording=1 CommandBufferBindBlendState=53 CommandBufferBindChannelMaskState=53 CommandBufferBindColorState=53 CommandBufferBindPolygonState=52 CommandBufferBindDepthStencilState=52 CommandBufferBindVertexAttribState=10 CommandBufferBindVertexStreamState=10 CommandBufferBindProgram=52 CommandBufferBindVertexBuffers=22 CommandBufferBindUniformBuffer=52 CommandBufferDrawArrays=22 CommandBufferClearColor=3 CommandBufferClearDepthStencil=4 CommandBufferSetViewport=26 CommandBufferSetScissor=26 CommandBufferBindSeparateTextures=26 CommandBufferBindSeparateSamplers=26 CommandBufferSetStencilRef=52 CommandBufferCopyTextureToTexture=1 CommandBufferCopyBufferToBuffer=2 CommandBufferReportCounter=54 CommandBufferSetRenderTargets=24 CommandBufferBarrier=19 QueueFenceSync=1 SyncWait=2 QueueWaitSync=1 EventGetValue=2 CommandBufferSignalEvent=1
+[dm]     1.091s [longframe] frame 2 (0.89 s) whole frame 83.9 ms, submit+present 2.3 ms, GPU 1.9 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm]     1.189s [longframe] frame 5 (0.95 s) whole frame 33.8 ms, submit+present 0.7 ms, GPU 1.8 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm]     1.223s [longframe] frame 6 (0.97 s) whole frame 25.3 ms, submit+present 0.5 ms, GPU 1.9 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm]     1.254s [longframe] frame 7 (1.01 s) whole frame 33.5 ms, submit+present 0.5 ms, GPU 1.9 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm]     1.358s [longframe] frame 10 (1.09 s) whole frame 33.4 ms, submit+present 0.6 ms, GPU 1.9 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm]     1.391s [longframe] frame 11 (1.12 s) whole frame 33.2 ms, submit+present 0.5 ms, GPU 1.8 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm]     1.425s [longframe] frame 12 (1.17 s) whole frame 46.6 ms, submit+present 2.6 ms, GPU 3.4 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm]     1.491s [longframe] frame 14 (1.22 s) whole frame 33.8 ms, submit+present 2.0 ms, GPU 0.1 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm]     1.558s [longframe] frame 16 (1.29 s) whole frame 35.3 ms, submit+present 2.0 ms, GPU 0.1 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm]     1.591s [longframe] frame 17 (1.33 s) whole frame 37.7 ms, submit+present 1.0 ms, GPU 2.0 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm]     1.627s audren: rendered 200 frames, 0 of them not silent
+[dm]     1.838s front end: device shaken (peak 2.4 G)
+[dm]     3.231s [input] controller (device 10) is player 1 (npad 0)
+[dm]     3.231s [haptics] input device 10: rumble on the device
+[dm]     3.330s [vk] [mgs-425-submit] frame=76 stick=0 early=1 pad_read_ms=16.520 read_queue_ms=10.135 queue_ms=36.697 blit_ms=34.530
+[dm]     3.412s [vk] [mgs-425-display] frame=76 present_display_ms=43.966 pad_display_ms=141.849
+[dm]     3.696s [vk] [mgs-425-submit] frame=87 stick=0 early=1 pad_read_ms=5.130 read_queue_ms=7.179 queue_ms=37.976 blit_ms=33.174
+[dm]     3.779s [vk] [mgs-425-display] frame=87 present_display_ms=44.415 pad_display_ms=127.874
+[dm]     3.958s save commit #18: /data/user/0/org.nx2a.t0100d0b01c4f4000/files/save.work swapped atomically into /data/user/0/org.nx2a.t0100d0b01c4f4000/files/save (0 save writes so far) (clone + swap 5454 us, since this transaction's first write 0 us)
+[dm]     4.054s [input] controller in use (device 10)
+[dm]     4.120s save commit #19: /data/user/0/org.nx2a.t0100d0b01c4f4000/files/save.work swapped atomically into /data/user/0/org.nx2a.t0100d0b01c4f4000/files/save (0 save writes so far) (clone + swap 5713 us, since this transaction's first write 0 us)
+[dm]     4.125s save commit #20: /data/user/0/org.nx2a.t0100d0b01c4f4000/files/save.work swapped atomically into /data/user/0/org.nx2a.t0100d0b01c4f4000/files/save (0 save writes so far) (clone + swap 5072 us, since this transaction's first write 0 us)
+[dm]     4.620s [vk] memory pools in the last 4.3 s: 50 made (559.9 MB, 132.4 ms; 0 in slab slots, 0 from kept buffers), 12 dropped (126.6 MB, 80.1 ms); slabs 0.0 MB, 12 buffers kept (126.6 MB)
+[dm]     4.627s [vk] texture 512x512x1 nvn format 0x44 at 0x7810a58000 (pool flags 0x22): the CPU filled it before its first use: uploaded from its storage
+[dm]     4.628s [vk] texture 512x512x1 nvn format 0x42 at 0x7810aae000 (pool flags 0x22): the CPU filled it before its first use: uploaded from its storage
+[dm]     4.628s [vk] texture 64x64x1 nvn format 0x42 at 0x7810ada000 (pool flags 0x22): the CPU filled it before its first use: uploaded from its storage
+[dm]     4.628s [vk] texture 512x512x1 nvn format 0x42 at 0x7810adc000 (pool flags 0x22): the CPU filled it before its first use: uploaded from its storage
+[dm]     4.628s [vk] texture 512x512x1 nvn format 0x42 at 0x7810b08000 (pool flags 0x22): the CPU filled it before its first use: uploaded from its storage
+[dm]     4.844s [vk] [mid603] generated 121 input=1920x1080
+[dm]     4.865s [longframe] frame 116 (4.63 s) whole frame 61.0 ms, submit+present 7.2 ms, GPU 4.7 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm]     5.092s [vk] texture 2048x1024x1 nvn format 0x44 at 0x77f09c5000 (pool flags 0x22): the CPU filled it before its first use: uploaded from its storage
+[dm]     5.093s [vk] texture 2048x1024x1 nvn format 0x44 at 0x77f0c71000 (pool flags 0x22): the CPU filled it before its first use: uploaded from its storage
+[dm]     5.119s [vk] texture 256x128x1 nvn format 0x44 at 0x77f0f1d000 (pool flags 0x22): the CPU filled it before its first use: uploaded from its storage
+[dm]     5.259s [longframe] frame 127 (5.04 s) whole frame 109.3 ms, submit+present 12.8 ms, GPU 8.6 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm]     5.293s [longframe] frame 128 (5.09 s) whole frame 53.6 ms, submit+present 14.5 ms, GPU 10.7 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm]     5.364s save commit #21: /data/user/0/org.nx2a.t0100d0b01c4f4000/files/save.work swapped atomically into /data/user/0/org.nx2a.t0100d0b01c4f4000/files/save (0 save writes so far) (clone + swap 5511 us, since this transaction's first write 0 us)
+[dm]     5.369s save commit #22: /data/user/0/org.nx2a.t0100d0b01c4f4000/files/save.work swapped atomically into /data/user/0/org.nx2a.t0100d0b01c4f4000/files/save (0 save writes so far) (clone + swap 4764 us, since this transaction's first write 0 us)
+[dm]     5.629s [longframe] frame 138 (5.37 s) whole frame 47.5 ms, submit+present 0.7 ms, GPU 1.8 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm]     7.797s [vk] [mgs-425-submit] frame=210 stick=0 early=1 pad_read_ms=0.070 read_queue_ms=1.601 queue_ms=32.572 blit_ms=32.902
+[dm]     7.879s [vk] [mgs-425-display] frame=210 present_display_ms=44.148 pad_display_ms=111.293
+[dm]     8.844s [vk] [mid603] generated 241 input=1920x1080
+[dm]    10.430s [vk] [mgs-425-submit] frame=289 stick=0 early=1 pad_read_ms=4.320 read_queue_ms=20.272 queue_ms=33.700 blit_ms=32.457
+[dm]    10.511s [vk] [mgs-425-display] frame=289 present_display_ms=43.987 pad_display_ms=134.736
+[dm]    10.586s audio #0 device callbacks 2000: 240–240 frames each, 3.3 blocks queued on average at callback; in these 2000, 0 underruns, 0.0 ms zero-padded
+[dm]    10.606s audio #1 device callbacks 2000: 240–240 frames each, 3.8 blocks queued on average at callback; in these 2000, 0 underruns, 0.0 ms zero-padded
+[dm]    10.627s audren: render time mean 0.03 ms / max 0.70 ms (5 ms budget per frame, last 2000 frames); catch-up renders so far 0
+[dm]    10.735s [nvn] timing up to frame 300: frame time p50 33.33 / p95 35.56 / max 109.31 ms (299 frames); frame work p50 33.24 / p95 35.44 / max 109.25 ms (299 frames); NVN submit+present p50 0.59 / p95 2.29 / max 14.48 ms (299 frames); GPU p50 2.03 / p95 2.08 / max 10.71 ms (292 frames);
+[dm]    10.735s [nvn] frame interval up to frame 300: >16.7ms 294 / 299 frames, p99 60.99 ms
+[dm]    10.735s [nvn] on-screen up to frame 300: 287 frames, dropped 0 (discarded 0), p99 33.34 ms; footprint 982 MiB; brightness -1.00; thermal -1
+[dm]    10.735s [nvn] thread policy: main thread real-time computation 0.00 ms / period 0.00 ms, real-time policy not in effect, current priority 10 (base 10, policy 0); 29 worker threads QoS 0x21; present QoS 0
+[dm]    10.735s [nvn] packaged textures: first uploads 0, re-uploads on pool content change 0; write-protection faults 0, pages unprotected before host writes 0; missed 0 (cumulative)
+[dm]    10.768s [nvn] frame 300: 62 functions 1905 calls
+[dm]    10.795s [vk] [mgs-425-submit] frame=300 stick=0 early=1 pad_read_ms=6.320 read_queue_ms=22.078 queue_ms=27.322 blit_ms=32.777
+[dm]    10.811s [vk] [perf] display timing: 600 frames, 0 resyncs, 0 shown a vsync or more after their time (cumulative)
+[dm]    10.878s [vk] [mgs-425-display] frame=300 present_display_ms=45.190 pad_display_ms=133.687
+[dm]    11.029s [vk] [mgs-425-submit] frame=307 stick=0 early=1 pad_read_ms=16.200 read_queue_ms=19.647 queue_ms=28.787 blit_ms=32.618
+[dm]    11.111s [vk] [mgs-425-display] frame=307 present_display_ms=45.017 pad_display_ms=142.269
+[dm]    12.844s [vk] [mid603] generated 361 input=1920x1080
+[dm]    13.815s save commit #23: /data/user/0/org.nx2a.t0100d0b01c4f4000/files/save.work swapped atomically into /data/user/0/org.nx2a.t0100d0b01c4f4000/files/save (0 save writes so far) (clone + swap 19623 us, since this transaction's first write 0 us)
+[dm]    13.819s save commit #24: /data/user/0/org.nx2a.t0100d0b01c4f4000/files/save.work swapped atomically into /data/user/0/org.nx2a.t0100d0b01c4f4000/files/save (0 save writes so far) (clone + swap 4697 us, since this transaction's first write 0 us)
+[dm]    13.928s [longframe] frame 387 (13.68 s) whole frame 52.9 ms, submit+present 0.4 ms, GPU 0.1 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm]    14.062s [longframe] frame 391 (13.82 s) whole frame 61.1 ms, submit+present 1.5 ms, GPU 1.9 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm]    14.167s save commit #25: /data/user/0/org.nx2a.t0100d0b01c4f4000/files/save.work swapped atomically into /data/user/0/org.nx2a.t0100d0b01c4f4000/files/save (0 save writes so far) (clone + swap 5654 us, since this transaction's first write 0 us)
+[dm]    14.171s save commit #26: /data/user/0/org.nx2a.t0100d0b01c4f4000/files/save.work swapped atomically into /data/user/0/org.nx2a.t0100d0b01c4f4000/files/save (0 save writes so far) (clone + swap 4387 us, since this transaction's first write 0 us)
+[dm]    14.240s [vk] memory pools in the last 9.6 s: 41 made (330.6 MB, 87.4 ms; 0 in slab slots, 0 from kept buffers), 0 dropped (0.0 MB, 0.0 ms); slabs 0.0 MB, 12 buffers kept (126.6 MB)
+[dm]    14.302s [vk] integer view: shader d94c86953e5c4527 stage 1 binding 1 (dim 1, array 0): texture id 257 32x64x1 nvn format 0xb target 1 levels 1 flags 0, view format 0, view depth-stencil mode -1, texture stencil mode 0 -> uint texels
+[dm]    14.304s [vk] a long submission: part 1 sent early
+[dm]    14.335s [vk] a long submission: part 1 sent early
+[dm]    14.369s [vk] a long submission: part 1 sent early
+[dm]    14.478s [longframe] frame 402 (14.25 s) whole frame 119.8 ms, submit+present 6.7 ms, GPU 2.2 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm]    15.461s [vk] [mgs-425-submit] frame=440 stick=0 early=1 pad_read_ms=11.270 read_queue_ms=21.527 queue_ms=0.238 blit_ms=17.353
+[dm]    15.547s [vk] [mgs-425-display] frame=440 present_display_ms=45.126 pad_display_ms=95.514
+[dm]    16.462s [vk] [mgs-425-submit] frame=470 stick=0 early=1 pad_read_ms=12.060 read_queue_ms=13.493 queue_ms=0.161 blit_ms=17.942
+[dm]    16.546s [vk] [mgs-425-display] frame=470 present_display_ms=45.114 pad_display_ms=88.770
+[dm]    16.879s [vk] [mid603] generated 481 input=1920x1080
+[dm]    17.831s [thread] waits ended within the spin: 4096, parked after it: 4300
+[dm]    19.528s [vk] [mgs-425-submit] frame=562 stick=0 early=1 pad_read_ms=15.530 read_queue_ms=7.107 queue_ms=0.038 blit_ms=20.437
+[dm]    19.612s [vk] [mgs-425-display] frame=562 present_display_ms=44.899 pad_display_ms=88.011
+[dm]    20.128s [vk] [mgs-425-submit] frame=580 stick=0 early=1 pad_read_ms=7.060 read_queue_ms=20.524 queue_ms=0.026 blit_ms=20.593
+[dm]    20.212s [vk] [mgs-425-display] frame=580 present_display_ms=44.557 pad_display_ms=92.760
+[dm]    20.586s audio #0 device callbacks 4000: 240–240 frames each, 3.3 blocks queued on average at callback; in these 2000, 0 underruns, 0.0 ms zero-padded
+[dm]    20.606s audio #1 device callbacks 4000: 240–240 frames each, 3.8 blocks queued on average at callback; in these 2000, 0 underruns, 0.0 ms zero-padded
+[dm]    20.626s audren: render time mean 0.03 ms / max 0.80 ms (5 ms budget per frame, last 2000 frames); catch-up renders so far 0
+[dm]    20.661s [vk] [mgs-425-submit] frame=596 stick=0 early=1 pad_read_ms=14.730 read_queue_ms=17.305 queue_ms=0.032 blit_ms=19.309
+[dm]    20.745s [vk] [mgs-425-display] frame=596 present_display_ms=45.271 pad_display_ms=96.647
+[dm]    20.774s [vk] replay up to present 600: draws 149843, skipped (no program 0, no target 0, no pipeline 0), passes 12628, clears folded 3631, dispatches 0, pipelines 2041; presents shown 599, no image 0, never drawn 0; uniform updates landed 0 (superseded 0, shadows 0, CPU reads racing a GPU write 0), same targets kept 0, most draws in one pass 505
+[dm]    20.774s [vk] replay per frame (last 600): 250 draws, replay 1.10 ms (descriptor sets 0.22, pipeline keys 0.10), queue submit 3.54 ms, uniform shadows 0 KB; GPU busy 3.33 ms; texture uploads 0.0 (0.01 MB, 0.01 ms); descriptor sets reused 34167, new 30618, key arena bypasses 0 (collecting 0.11 ms, hashing 0.01, new ones 0.06), kept per stage 392 a frame (memo differences 0)
+[dm]    20.775s [nvn] timing up to frame 600: frame time p50 33.35 / p95 34.29 / max 119.82 ms (300 frames); frame work p50 33.26 / p95 34.20 / max 119.73 ms (300 frames); NVN submit+present p50 1.82 / p95 2.18 / max 6.69 ms (300 frames); GPU p50 5.10 / p95 7.66 / max 7.79 ms (300 frames);
+[dm]    20.775s [nvn] frame interval up to frame 600: >16.7ms 297 / 300 frames, p99 52.94 ms
+[dm]    20.775s [nvn] on-screen up to frame 600: 300 frames, dropped 0 (discarded 0), p99 33.34 ms; footprint 1011 MiB; brightness -1.00; thermal -1
+[dm]    20.775s [nvn] vertex bindings up to frame 600: per frame address lookups 0 / reused 0, vertex table writes 0 / skipped 0
+[dm]    20.775s [nvn] thread policy: main thread real-time computation 0.00 ms / period 0.00 ms, real-time policy not in effect, current priority 10 (base 10, policy 0); 31 worker threads QoS 0x21; present QoS 0
+[dm]    20.775s [nvn] packaged textures: first uploads 0, re-uploads on pool content change 0; write-protection faults 0, pages unprotected before host writes 0; missed 0 (cumulative)
+[dm]    20.808s [nvn] frame 600: 64 functions 4445 calls
+[dm]    20.828s [vk] [perf] display timing: 1200 frames, 0 resyncs, 0 shown a vsync or more after their time (cumulative)
+[dm]    20.878s [vk] [mid603] generated 601 input=1920x1080
+[dm]    21.294s [vk] [mgs-425-submit] frame=615 stick=0 early=1 pad_read_ms=5.830 read_queue_ms=27.658 queue_ms=0.037 blit_ms=19.571
+[dm]    21.381s [vk] [mgs-425-display] frame=615 present_display_ms=44.804 pad_display_ms=97.899
+[dm]    22.827s [vk] [mgs-425-submit] frame=661 stick=0 early=1 pad_read_ms=2.720 read_queue_ms=18.723 queue_ms=0.566 blit_ms=17.256
+[dm]    22.912s [vk] [mgs-425-display] frame=661 present_display_ms=45.022 pad_display_ms=84.286
+[dm]    23.439s ToCalendarTime: first conversion 1797885689 → 2026-12-22 05:41 (time zone KST, offset 32400 s)
+[dm]    23.887s [longframe] frame 679 (23.46 s) whole frame 47.7 ms, submit+present 3.0 ms, GPU 7.1 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm]    23.921s [longframe] frame 680 (23.68 s) whole frame 227.3 ms, submit+present 2.3 ms, GPU 6.6 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm]    25.091s [vk] [mid603] generated 721 input=1920x1080
+[dm]    26.443s [thread] waits ended within the spin: 8192, parked after it: 9226
+[dm]    29.091s [vk] [mid603] generated 841 input=1920x1080
+[dm]    30.585s audio #0 device callbacks 6000: 240–240 frames each, 3.3 blocks queued on average at callback; in these 2000, 0 underruns, 0.0 ms zero-padded
+[dm]    30.606s audio #1 device callbacks 6000: 240–240 frames each, 3.8 blocks queued on average at callback; in these 2000, 0 underruns, 0.0 ms zero-padded
+[dm]    30.626s audren: render time mean 0.04 ms / max 0.78 ms (5 ms budget per frame, last 2000 frames); catch-up renders so far 0
+[dm]    30.959s [nvn] timing up to frame 900: frame time p50 33.34 / p95 34.91 / max 227.32 ms (300 frames); frame work p50 33.27 / p95 34.84 / max 227.25 ms (300 frames); NVN submit+present p50 2.41 / p95 2.61 / max 5.13 ms (300 frames); GPU p50 9.56 / p95 10.37 / max 10.57 ms (300 frames);
+[dm]    30.959s [nvn] frame interval up to frame 900: >16.7ms 299 / 300 frames, p99 45.16 ms
+[dm]    30.959s [nvn] on-screen up to frame 900: 300 frames, dropped 1 (discarded 0), p99 33.34 ms; footprint 956 MiB; brightness -1.00; thermal -1
+[dm]    30.959s [nvn] vertex bindings up to frame 900: per frame address lookups 0 / reused 0, vertex table writes 0 / skipped 0
+[dm]    30.959s [nvn] thread policy: main thread real-time computation 0.00 ms / period 0.00 ms, real-time policy not in effect, current priority 10 (base 10, policy 0); 31 worker threads QoS 0x21; present QoS 0
+[dm]    30.959s [nvn] packaged textures: first uploads 0, re-uploads on pool content change 0; write-protection faults 0, pages unprotected before host writes 0; missed 0 (cumulative)
+[dm]    30.993s [nvn] frame 900: 64 functions 7778 calls
+[dm]    31.026s [vk] [perf] display timing: 1800 frames, 1 resyncs, 0 shown a vsync or more after their time (cumulative)
+[dm]    33.091s [vk] [mid603] generated 961 input=1920x1080
+[dm]    37.092s [vk] [mid603] generated 1081 input=1920x1080
+[dm]    40.585s audio #0 device callbacks 8000: 240–240 frames each, 3.3 blocks queued on average at callback; in these 2000, 0 underruns, 0.0 ms zero-padded
+[dm]    40.606s audio #1 device callbacks 8000: 240–240 frames each, 3.8 blocks queued on average at callback; in these 2000, 0 underruns, 0.0 ms zero-padded
+[dm]    40.626s audren: render time mean 0.04 ms / max 1.24 ms (5 ms budget per frame, last 2000 frames); catch-up renders so far 0
+[dm]    40.958s [vk] replay up to present 1200: draws 652055, skipped (no program 0, no target 0, no pipeline 0), passes 28228, clears folded 9031, dispatches 0, pipelines 2041; presents shown 1199, no image 0, never drawn 0; uniform updates landed 0 (superseded 0, shadows 0, CPU reads racing a GPU write 0), same targets kept 0, most draws in one pass 505
+[dm]    40.958s [vk] replay per frame (last 600): 837 draws, replay 2.08 ms (descriptor sets 0.57, pipeline keys 0.27), queue submit 9.69 ms, uniform shadows 0 KB; GPU busy 9.62 ms; texture uploads 0.0 (0.00 MB, 0.00 ms); descriptor sets reused 153298, new 123968, key arena bypasses 0 (collecting 0.33 ms, hashing 0.03, new ones 0.10), kept per stage 1320 a frame (memo differences 0)
+[dm]    40.959s [nvn] timing up to frame 1200: frame time p50 33.37 / p95 35.07 / max 36.67 ms (300 frames); frame work p50 33.29 / p95 35.00 / max 36.60 ms (300 frames); NVN submit+present p50 2.37 / p95 2.54 / max 3.21 ms (300 frames); GPU p50 10.48 / p95 10.67 / max 11.01 ms (300 frames);
+[dm]    40.959s [nvn] frame interval up to frame 1200: >16.7ms 300 / 300 frames, p99 36.58 ms
+[dm]    40.959s [nvn] on-screen up to frame 1200: 300 frames, dropped 0 (discarded 0), p99 33.34 ms; footprint 956 MiB; brightness -1.00; thermal -1
+[dm]    40.959s [nvn] vertex bindings up to frame 1200: per frame address lookups 0 / reused 0, vertex table writes 0 / skipped 0
+[dm]    40.959s [nvn] thread policy: main thread real-time computation 0.00 ms / period 0.00 ms, real-time policy not in effect, current priority 10 (base 10, policy 0); 31 worker threads QoS 0x21; present QoS 0
+[dm]    40.959s [nvn] packaged textures: first uploads 0, re-uploads on pool content change 0; write-protection faults 0, pages unprotected before host writes 0; missed 0 (cumulative)
+[dm]    40.991s [nvn] frame 1200: 64 functions 7571 calls
+[dm]    41.026s [vk] [perf] display timing: 2400 frames, 1 resyncs, 0 shown a vsync or more after their time (cumulative)
+[dm]    41.092s [vk] [mid603] generated 1201 input=1920x1080
+[dm]    42.276s [thread] waits ended within the spin: 16384, parked after it: 19575
+[dm]    45.091s [vk] [mid603] generated 1321 input=1920x1080
+[dm]    49.092s [vk] [mid603] generated 1441 input=1920x1080
+[dm]    50.585s audio #0 device callbacks 10000: 240–240 frames each, 3.3 blocks queued on average at callback; in these 2000, 0 underruns, 0.0 ms zero-padded
+[dm]    50.605s audio #1 device callbacks 10000: 240–240 frames each, 3.8 blocks queued on average at callback; in these 2000, 0 underruns, 0.0 ms zero-padded
+[dm]    50.625s audren: render time mean 0.03 ms / max 0.98 ms (5 ms budget per frame, last 2000 frames); catch-up renders so far 0
+[dm]    50.958s [nvn] timing up to frame 1500: frame time p50 33.34 / p95 34.49 / max 41.58 ms (300 frames); frame work p50 33.26 / p95 34.39 / max 41.51 ms (300 frames); NVN submit+present p50 2.33 / p95 2.49 / max 2.95 ms (300 frames); GPU p50 10.33 / p95 10.42 / max 10.48 ms (300 frames);
+[dm]    50.958s [nvn] frame interval up to frame 1500: >16.7ms 300 / 300 frames, p99 35.89 ms
+[dm]    50.958s [nvn] on-screen up to frame 1500: 300 frames, dropped 0 (discarded 0), p99 33.34 ms; footprint 956 MiB; brightness -1.00; thermal -1
+[dm]    50.958s [nvn] vertex bindings up to frame 1500: per frame address lookups 0 / reused 0, vertex table writes 0 / skipped 0
+[dm]    50.958s [nvn] thread policy: main thread real-time computation 0.00 ms / period 0.00 ms, real-time policy not in effect, current priority 10 (base 10, policy 0); 31 worker threads QoS 0x21; present QoS 0
+[dm]    50.958s [nvn] packaged textures: first uploads 0, re-uploads on pool content change 0; write-protection faults 0, pages unprotected before host writes 0; missed 0 (cumulative)
+[dm]    50.992s [nvn] frame 1500: 64 functions 7622 calls
+[dm]    51.024s [vk] [perf] display timing: 3000 frames, 1 resyncs, 0 shown a vsync or more after their time (cumulative)
+[dm]    53.090s [vk] [mid603] generated 1561 input=1920x1080
+[dm]    57.092s [vk] [mid603] generated 1681 input=1920x1080
+[dm]    60.585s audio #0 device callbacks 12000: 240–240 frames each, 3.3 blocks queued on average at callback; in these 2000, 0 underruns, 0.0 ms zero-padded
+[dm]    60.605s audio #1 device callbacks 12000: 240–240 frames each, 3.8 blocks queued on average at callback; in these 2000, 0 underruns, 0.0 ms zero-padded
+[dm]    60.625s audren: rendered 12000 frames, 0 of them not silent
+[dm]    60.625s audren: render time mean 0.03 ms / max 0.79 ms (5 ms budget per frame, last 2000 frames); catch-up renders so far 0
+[dm]    60.958s [vk] replay up to present 1800: draws 1168023, skipped (no program 0, no target 0, no pipeline 0), passes 43828, clears folded 14431, dispatches 0, pipelines 2041; presents shown 1799, no image 0, never drawn 0; uniform updates landed 0 (superseded 0, shadows 0, CPU reads racing a GPU write 0), same targets kept 0, most draws in one pass 505
+[dm]    60.958s [vk] replay per frame (last 600): 860 draws, replay 2.14 ms (descriptor sets 0.59, pipeline keys 0.28), queue submit 10.31 ms, uniform shadows 0 KB; GPU busy 10.32 ms; texture uploads 0.0 (0.00 MB, 0.00 ms); descriptor sets reused 273451, new 221371, key arena bypasses 0 (collecting 0.34 ms, hashing 0.03, new ones 0.11), kept per stage 1357 a frame (memo differences 0)
+[dm]    60.958s [nvn] timing up to frame 1800: frame time p50 33.32 / p95 34.24 / max 34.93 ms (300 frames); frame work p50 33.24 / p95 34.17 / max 34.84 ms (300 frames); NVN submit+present p50 2.39 / p95 2.57 / max 3.19 ms (300 frames); GPU p50 10.32 / p95 10.39 / max 10.51 ms (300 frames);
+[dm]    60.958s [nvn] frame interval up to frame 1800: >16.7ms 300 / 300 frames, p99 34.70 ms
+[dm]    60.958s [nvn] on-screen up to frame 1800: 300 frames, dropped 0 (discarded 0), p99 33.33 ms; footprint 956 MiB; brightness -1.00; thermal -1
+[dm]    60.958s [nvn] vertex bindings up to frame 1800: per frame address lookups 0 / reused 0, vertex table writes 0 / skipped 0
+[dm]    60.958s [nvn] thread policy: main thread real-time computation 0.00 ms / period 0.00 ms, real-time policy not in effect, current priority 10 (base 10, policy 0); 31 worker threads QoS 0x21; present QoS 0
+[dm]    60.958s [nvn] packaged textures: first uploads 0, re-uploads on pool content change 0; write-protection faults 0, pages unprotected before host writes 0; missed 0 (cumulative)
+[dm]    60.991s [nvn] frame 1800: 64 functions 7763 calls
+[dm]    61.024s [vk] [perf] display timing: 3600 frames, 1 resyncs, 0 shown a vsync or more after their time (cumulative)
+[dm]    61.091s [vk] [mid603] generated 1801 input=1920x1080
+[dm]    63.057s [longframe] frame 1854 (62.81 s) whole frame 48.0 ms, submit+present 2.5 ms, GPU 10.4 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm]    65.092s [vk] [mid603] generated 1921 input=1920x1080
+[dm]    69.091s [vk] [mid603] generated 2041 input=1920x1080
+[dm]    70.585s audio #0 device callbacks 14000: 240–240 frames each, 3.3 blocks queued on average at callback; in these 2000, 0 underruns, 0.0 ms zero-padded
+[dm]    70.605s audio #1 device callbacks 14000: 240–240 frames each, 3.8 blocks queued on average at callback; in these 2000, 0 underruns, 0.0 ms zero-padded
+[dm]    70.625s audren: render time mean 0.03 ms / max 0.61 ms (5 ms budget per frame, last 2000 frames); catch-up renders so far 0
+[dm]    70.958s [nvn] timing up to frame 2100: frame time p50 33.38 / p95 34.34 / max 48.00 ms (300 frames); frame work p50 33.30 / p95 34.28 / max 47.92 ms (300 frames); NVN submit+present p50 2.44 / p95 2.63 / max 3.17 ms (300 frames); GPU p50 10.39 / p95 10.47 / max 10.53 ms (300 frames);
+[dm]    70.958s [nvn] frame interval up to frame 2100: >16.7ms 300 / 300 frames, p99 34.73 ms
+[dm]    70.958s [nvn] on-screen up to frame 2100: 300 frames, dropped 0 (discarded 0), p99 33.34 ms; footprint 964 MiB; brightness -1.00; thermal -1
+[dm]    70.958s [nvn] vertex bindings up to frame 2100: per frame address lookups 0 / reused 0, vertex table writes 0 / skipped 0
+[dm]    70.958s [nvn] thread policy: main thread real-time computation 0.00 ms / period 0.00 ms, real-time policy not in effect, current priority 10 (base 10, policy 0); 31 worker threads QoS 0x21; present QoS 0
+[dm]    70.958s [nvn] packaged textures: first uploads 0, re-uploads on pool content change 0; write-protection faults 0, pages unprotected before host writes 0; missed 0 (cumulative)
+[dm]    70.991s [nvn] frame 2100: 64 functions 7844 calls
+[dm]    71.024s [vk] [perf] display timing: 4200 frames, 2 resyncs, 0 shown a vsync or more after their time (cumulative)
+[dm]    72.110s [thread] waits ended within the spin: 32768, parked after it: 38112
+[dm]    73.091s [vk] [mid603] generated 2161 input=1920x1080
+[dm]    77.092s [vk] [mid603] generated 2281 input=1920x1080
+[dm]    80.585s audio #0 device callbacks 16000: 240–240 frames each, 3.3 blocks queued on average at callback; in these 2000, 0 underruns, 0.0 ms zero-padded
+[dm]    80.605s audio #1 device callbacks 16000: 240–240 frames each, 3.8 blocks queued on average at callback; in these 2000, 0 underruns, 0.0 ms zero-padded
+[dm]    80.625s audren: render time mean 0.03 ms / max 0.39 ms (5 ms budget per frame, last 2000 frames); catch-up renders so far 0
+[dm]    80.958s [vk] replay up to present 2400: draws 1711469, skipped (no program 0, no target 0, no pipeline 0), passes 59428, clears folded 19831, dispatches 0, pipelines 2041; presents shown 2399, no image 0, never drawn 0; uniform updates landed 0 (superseded 0, shadows 0, CPU reads racing a GPU write 0), same targets kept 0, most draws in one pass 505
+[dm]    80.958s [vk] replay per frame (last 600): 906 draws, replay 2.25 ms (descriptor sets 0.63, pipeline keys 0.30), queue submit 10.42 ms, uniform shadows 0 KB; GPU busy 10.28 ms; texture uploads 0.0 (0.00 MB, 0.00 ms); descriptor sets reused 402980, new 327333, key arena bypasses 0 (collecting 0.37 ms, hashing 0.04, new ones 0.11), kept per stage 1419 a frame (memo differences 0)
+[dm]    80.959s [nvn] timing up to frame 2400: frame time p50 33.35 / p95 34.31 / max 34.94 ms (300 frames); frame work p50 33.28 / p95 34.24 / max 34.86 ms (300 frames); NVN submit+present p50 2.47 / p95 2.64 / max 3.21 ms (300 frames); GPU p50 10.18 / p95 10.24 / max 10.65 ms (300 frames);
+[dm]    80.959s [nvn] frame interval up to frame 2400: >16.7ms 300 / 300 frames, p99 34.61 ms
+[dm]    80.959s [nvn] on-screen up to frame 2400: 300 frames, dropped 0 (discarded 0), p99 33.33 ms; footprint 964 MiB; brightness -1.00; thermal -1
+[dm]    80.959s [nvn] vertex bindings up to frame 2400: per frame address lookups 0 / reused 0, vertex table writes 0 / skipped 0
+[dm]    80.959s [nvn] thread policy: main thread real-time computation 0.00 ms / period 0.00 ms, real-time policy not in effect, current priority 10 (base 10, policy 0); 31 worker threads QoS 0x21; present QoS 0
+[dm]    80.959s [nvn] packaged textures: first uploads 0, re-uploads on pool content change 0; write-protection faults 0, pages unprotected before host writes 0; missed 0 (cumulative)
+[dm]    80.992s [nvn] frame 2400: 64 functions 7873 calls
+[dm]    81.025s [vk] [perf] display timing: 4800 frames, 2 resyncs, 0 shown a vsync or more after their time (cumulative)
+[dm]    81.092s [vk] [mid603] generated 2401 input=1920x1080
+[dm]    85.092s [vk] [mid603] generated 2521 input=1920x1080
+[dm]    89.092s [vk] [mid603] generated 2641 input=1920x1080
+[dm]    90.585s audio #0 device callbacks 18000: 240–240 frames each, 3.3 blocks queued on average at callback; in these 2000, 0 underruns, 0.0 ms zero-padded
+[dm]    90.605s audio #1 device callbacks 18000: 240–240 frames each, 3.8 blocks queued on average at callback; in these 2000, 0 underruns, 0.0 ms zero-padded
+[dm]    90.625s audren: render time mean 0.03 ms / max 0.64 ms (5 ms budget per frame, last 2000 frames); catch-up renders so far 0
+[dm]    90.959s [nvn] timing up to frame 2700: frame time p50 33.38 / p95 34.43 / max 35.86 ms (300 frames); frame work p50 33.30 / p95 34.35 / max 35.79 ms (300 frames); NVN submit+present p50 2.60 / p95 2.88 / max 3.29 ms (300 frames); GPU p50 10.13 / p95 10.63 / max 10.76 ms (300 frames);
+[dm]    90.959s [nvn] frame interval up to frame 2700: >16.7ms 300 / 300 frames, p99 34.95 ms
+[dm]    90.959s [nvn] on-screen up to frame 2700: 300 frames, dropped 0 (discarded 0), p99 33.34 ms; footprint 964 MiB; brightness -1.00; thermal -1
+[dm]    90.959s [nvn] vertex bindings up to frame 2700: per frame address lookups 0 / reused 0, vertex table writes 0 / skipped 0
+[dm]    90.959s [nvn] thread policy: main thread real-time computation 0.00 ms / period 0.00 ms, real-time policy not in effect, current priority 10 (base 10, policy 0); 31 worker threads QoS 0x21; present QoS 0
+[dm]    90.959s [nvn] packaged textures: first uploads 0, re-uploads on pool content change 0; write-protection faults 0, pages unprotected before host writes 0; missed 0 (cumulative)
+[dm]    90.993s [nvn] frame 2700: 64 functions 8359 calls
+[dm]    91.026s [vk] [perf] display timing: 5400 frames, 2 resyncs, 0 shown a vsync or more after their time (cumulative)
+[dm]    93.092s [vk] [mid603] generated 2761 input=1920x1080
+[dm]    97.092s [vk] [mid603] generated 2881 input=1920x1080
+[dm]   100.584s audio #0 device callbacks 20000: 240–240 frames each, 3.3 blocks queued on average at callback; in these 2000, 0 underruns, 0.0 ms zero-padded
+[dm]   100.605s audio #1 device callbacks 20000: 240–240 frames each, 3.8 blocks queued on average at callback; in these 2000, 0 underruns, 0.0 ms zero-padded
+[dm]   100.625s audren: render time mean 0.04 ms / max 0.98 ms (5 ms budget per frame, last 2000 frames); catch-up renders so far 0
+[dm]   100.958s [vk] replay up to present 3000: draws 2310656, skipped (no program 0, no target 0, no pipeline 0), passes 75028, clears folded 25231, dispatches 0, pipelines 2041; presents shown 2999, no image 0, never drawn 0; uniform updates landed 0 (superseded 0, shadows 0, CPU reads racing a GPU write 0), same targets kept 0, most draws in one pass 505
+[dm]   100.958s [vk] replay per frame (last 600): 999 draws, replay 2.43 ms (descriptor sets 0.71, pipeline keys 0.32), queue submit 10.40 ms, uniform shadows 0 KB; GPU busy 10.17 ms; texture uploads 0.0 (0.00 MB, 0.00 ms); descriptor sets reused 554691, new 436619, key arena bypasses 0 (collecting 0.42 ms, hashing 0.04, new ones 0.12), kept per stage 1562 a frame (memo differences 0)
+[dm]   100.958s [vk] images: 1541 live, 400 MB of textures, 219 evicted so far (a newer texture over their memory)
+[dm]   100.958s [nvn] timing up to frame 3000: frame time p50 33.33 / p95 34.44 / max 38.22 ms (300 frames); frame work p50 33.26 / p95 34.37 / max 38.15 ms (300 frames); NVN submit+present p50 2.72 / p95 2.84 / max 3.50 ms (300 frames); GPU p50 10.12 / p95 10.17 / max 10.57 ms (300 frames);
+[dm]   100.958s [nvn] frame interval up to frame 3000: >16.7ms 300 / 300 frames, p99 35.79 ms
+[dm]   100.958s [nvn] on-screen up to frame 3000: 300 frames, dropped 0 (discarded 0), p99 33.34 ms; footprint 964 MiB; brightness -1.00; thermal -1
+[dm]   100.958s [nvn] vertex bindings up to frame 3000: per frame address lookups 0 / reused 0, vertex table writes 0 / skipped 0
+[dm]   100.958s [nvn] thread policy: main thread real-time computation 0.00 ms / period 0.00 ms, real-time policy not in effect, current priority 10 (base 10, policy 0); 31 worker threads QoS 0x21; present QoS 0
+[dm]   100.958s [nvn] packaged textures: first uploads 0, re-uploads on pool content change 0; write-protection faults 0, pages unprotected before host writes 0; missed 0 (cumulative)
+[dm]   100.994s [nvn] frame 3000: 64 functions 8437 calls
+[dm]   101.024s [vk] [perf] display timing: 6000 frames, 2 resyncs, 0 shown a vsync or more after their time (cumulative)
+[dm]   101.092s [vk] [mid603] generated 3001 input=1920x1080
+[dm]   105.092s [vk] [mid603] generated 3121 input=1920x1080
+[dm]   109.095s [vk] [mid603] generated 3241 input=1920x1080
+[dm]   110.584s audio #0 device callbacks 22000: 240–240 frames each, 3.3 blocks queued on average at callback; in these 2000, 0 underruns, 0.0 ms zero-padded
+[dm]   110.604s audio #1 device callbacks 22000: 240–240 frames each, 3.8 blocks queued on average at callback; in these 2000, 0 underruns, 0.0 ms zero-padded
+[dm]   110.625s audren: render time mean 0.03 ms / max 0.83 ms (5 ms budget per frame, last 2000 frames); catch-up renders so far 0
+[dm]   110.959s [nvn] timing up to frame 3300: frame time p50 33.37 / p95 34.89 / max 35.99 ms (300 frames); frame work p50 33.30 / p95 34.81 / max 35.91 ms (300 frames); NVN submit+present p50 2.63 / p95 2.79 / max 3.24 ms (300 frames); GPU p50 10.28 / p95 10.40 / max 10.53 ms (300 frames);
+[dm]   110.959s [nvn] frame interval up to frame 3300: >16.7ms 300 / 300 frames, p99 35.78 ms
+[dm]   110.959s [nvn] on-screen up to frame 3300: 300 frames, dropped 0 (discarded 0), p99 33.34 ms; footprint 964 MiB; brightness -1.00; thermal -1
+[dm]   110.959s [nvn] vertex bindings up to frame 3300: per frame address lookups 0 / reused 0, vertex table writes 0 / skipped 0
+[dm]   110.959s [nvn] thread policy: main thread real-time computation 0.00 ms / period 0.00 ms, real-time policy not in effect, current priority 10 (base 10, policy 0); 31 worker threads QoS 0x21; present QoS 0
+[dm]   110.959s [nvn] packaged textures: first uploads 0, re-uploads on pool content change 0; write-protection faults 0, pages unprotected before host writes 0; missed 0 (cumulative)
+[dm]   110.993s [nvn] frame 3300: 64 functions 8577 calls
+[dm]   111.028s [vk] [perf] display timing: 6600 frames, 2 resyncs, 0 shown a vsync or more after their time (cumulative)
+[dm]   113.094s [vk] [mid603] generated 3361 input=1920x1080
+[dm]   117.093s [vk] [mid603] generated 3481 input=1920x1080
+[dm]   120.584s audio #0 device callbacks 24000: 240–240 frames each, 3.3 blocks queued on average at callback; in these 2000, 0 underruns, 0.0 ms zero-padded
+[dm]   120.604s audio #1 device callbacks 24000: 240–240 frames each, 3.8 blocks queued on average at callback; in these 2000, 0 underruns, 0.0 ms zero-padded
+[dm]   120.625s audren: rendered 24000 frames, 0 of them not silent
+[dm]   120.625s audren: render time mean 0.04 ms / max 0.59 ms (5 ms budget per frame, last 2000 frames); catch-up renders so far 0
+[dm]   120.958s [vk] replay up to present 3600: draws 2974279, skipped (no program 0, no target 0, no pipeline 0), passes 90628, clears folded 30631, dispatches 0, pipelines 2041; presents shown 3599, no image 0, never drawn 0; uniform updates landed 0 (superseded 0, shadows 0, CPU reads racing a GPU write 0), same targets kept 0, most draws in one pass 510
+[dm]   120.958s [vk] replay per frame (last 600): 1106 draws, replay 2.41 ms (descriptor sets 0.71, pipeline keys 0.34), queue submit 10.34 ms, uniform shadows 0 KB; GPU busy 10.26 ms; texture uploads 0.0 (0.00 MB, 0.00 ms); descriptor sets reused 720480, new 547380, key arena bypasses 0 (collecting 0.41 ms, hashing 0.05, new ones 0.12), kept per stage 1751 a frame (memo differences 0)
+[dm]   120.959s [nvn] timing up to frame 3600: frame time p50 33.40 / p95 34.73 / max 36.66 ms (300 frames); frame work p50 33.33 / p95 34.67 / max 36.59 ms (300 frames); NVN submit+present p50 2.66 / p95 2.81 / max 3.34 ms (300 frames); GPU p50 10.25 / p95 10.39 / max 10.53 ms (300 frames);
+[dm]   120.959s [nvn] frame interval up to frame 3600: >16.7ms 300 / 300 frames, p99 35.23 ms
+[dm]   120.959s [nvn] on-screen up to frame 3600: 300 frames, dropped 0 (discarded 0), p99 33.34 ms; footprint 964 MiB; brightness -1.00; thermal -1
+[dm]   120.959s [nvn] vertex bindings up to frame 3600: per frame address lookups 0 / reused 0, vertex table writes 0 / skipped 0
+[dm]   120.959s [nvn] thread policy: main thread real-time computation 0.00 ms / period 0.00 ms, real-time policy not in effect, current priority 10 (base 10, policy 0); 31 worker threads QoS 0x21; present QoS 0
+[dm]   120.959s [nvn] packaged textures: first uploads 0, re-uploads on pool content change 0; write-protection faults 0, pages unprotected before host writes 0; missed 0 (cumulative)
+[dm]   120.991s [nvn] frame 3600: 64 functions 8624 calls
+[dm]   121.027s [vk] [perf] display timing: 7200 frames, 2 resyncs, 0 shown a vsync or more after their time (cumulative)
+[dm]   121.094s [vk] [mid603] generated 3601 input=1920x1080
+[dm]   125.094s [vk] [mid603] generated 3721 input=1920x1080
+[dm]   129.094s [vk] [mid603] generated 3841 input=1920x1080
+[dm]   130.584s audio #0 device callbacks 26000: 240–240 frames each, 3.3 blocks queued on average at callback; in these 2000, 0 underruns, 0.0 ms zero-padded
+[dm]   130.604s audio #1 device callbacks 26000: 240–240 frames each, 3.8 blocks queued on average at callback; in these 2000, 0 underruns, 0.0 ms zero-padded
+[dm]   130.625s audren: render time mean 0.05 ms / max 0.98 ms (5 ms budget per frame, last 2000 frames); catch-up renders so far 0
+[dm]   130.960s [nvn] timing up to frame 3900: frame time p50 33.35 / p95 34.69 / max 35.67 ms (300 frames); frame work p50 33.26 / p95 34.62 / max 35.60 ms (300 frames); NVN submit+present p50 2.74 / p95 2.86 / max 3.44 ms (300 frames); GPU p50 10.43 / p95 10.60 / max 10.68 ms (300 frames);
+[dm]   130.960s [nvn] frame interval up to frame 3900: >16.7ms 300 / 300 frames, p99 35.58 ms
+[dm]   130.960s [nvn] on-screen up to frame 3900: 300 frames, dropped 0 (discarded 0), p99 33.34 ms; footprint 964 MiB; brightness -1.00; thermal -1
+[dm]   130.960s [nvn] vertex bindings up to frame 3900: per frame address lookups 0 / reused 0, vertex table writes 0 / skipped 0
+[dm]   130.960s [nvn] thread policy: main thread real-time computation 0.00 ms / period 0.00 ms, real-time policy not in effect, current priority 10 (base 10, policy 0); 31 worker threads QoS 0x21; present QoS 0
+[dm]   130.960s [nvn] packaged textures: first uploads 0, re-uploads on pool content change 0; write-protection faults 0, pages unprotected before host writes 0; missed 0 (cumulative)
+[dm]   130.992s [nvn] frame 3900: 64 functions 8921 calls
+[dm]   131.026s [vk] [perf] display timing: 7800 frames, 2 resyncs, 0 shown a vsync or more after their time (cumulative)
+[dm]   133.094s [vk] [mid603] generated 3961 input=1920x1080
+[dm]   137.093s [vk] [mid603] generated 4081 input=1920x1080
+[dm]   140.584s audio #0 device callbacks 28000: 240–240 frames each, 3.3 blocks queued on average at callback; in these 2000, 0 underruns, 0.0 ms zero-padded
+[dm]   140.604s audio #1 device callbacks 28000: 240–240 frames each, 3.8 blocks queued on average at callback; in these 2000, 0 underruns, 0.0 ms zero-padded
+[dm]   140.625s audren: render time mean 0.04 ms / max 1.13 ms (5 ms budget per frame, last 2000 frames); catch-up renders so far 0
+[dm]   140.959s [vk] replay up to present 4200: draws 3687132, skipped (no program 0, no target 0, no pipeline 0), passes 106228, clears folded 36031, dispatches 0, pipelines 2041; presents shown 4199, no image 0, never drawn 0; uniform updates landed 0 (superseded 0, shadows 0, CPU reads racing a GPU write 0), same targets kept 0, most draws in one pass 547
+[dm]   140.959s [vk] replay per frame (last 600): 1188 draws, replay 2.49 ms (descriptor sets 0.74, pipeline keys 0.36), queue submit 10.71 ms, uniform shadows 0 KB; GPU busy 10.55 ms; texture uploads 0.0 (0.00 MB, 0.00 ms); descriptor sets reused 894907, new 662946, key arena bypasses 0 (collecting 0.43 ms, hashing 0.05, new ones 0.12), kept per stage 1893 a frame (memo differences 0)
+[dm]   140.959s [nvn] timing up to frame 4200: frame time p50 33.34 / p95 34.78 / max 37.34 ms (300 frames); frame work p50 33.27 / p95 34.71 / max 37.28 ms (300 frames); NVN submit+present p50 2.70 / p95 2.86 / max 3.51 ms (300 frames); GPU p50 10.65 / p95 10.80 / max 11.54 ms (300 frames);
+[dm]   140.959s [nvn] frame interval up to frame 4200: >16.7ms 300 / 300 frames, p99 35.62 ms
+[dm]   140.959s [nvn] on-screen up to frame 4200: 300 frames, dropped 0 (discarded 0), p99 33.34 ms; footprint 964 MiB; brightness -1.00; thermal -1
+[dm]   140.959s [nvn] vertex bindings up to frame 4200: per frame address lookups 0 / reused 0, vertex table writes 0 / skipped 0
+[dm]   140.959s [nvn] thread policy: main thread real-time computation 0.00 ms / period 0.00 ms, real-time policy not in effect, current priority 10 (base 10, policy 0); 31 worker threads QoS 0x21; present QoS 0
+[dm]   140.959s [nvn] packaged textures: first uploads 0, re-uploads on pool content change 0; write-protection faults 0, pages unprotected before host writes 0; missed 0 (cumulative)
+[dm]   140.993s [nvn] frame 4200: 64 functions 8963 calls
+[dm]   141.026s [vk] [perf] display timing: 8400 frames, 2 resyncs, 0 shown a vsync or more after their time (cumulative)
+[dm]   141.094s [vk] [mid603] generated 4201 input=1920x1080
+[dm]   143.044s [thread] waits ended within the spin: 65536, parked after it: 78639
+[dm]   145.093s [vk] [mid603] generated 4321 input=1920x1080
+[dm]   149.093s [vk] [mid603] generated 4441 input=1920x1080
+[dm]   150.584s audio #0 device callbacks 30000: 240–240 frames each, 3.3 blocks queued on average at callback; in these 2000, 0 underruns, 0.0 ms zero-padded
+[dm]   150.604s audio #1 device callbacks 30000: 240–240 frames each, 3.8 blocks queued on average at callback; in these 2000, 0 underruns, 0.0 ms zero-padded
+[dm]   150.624s audren: render time mean 0.04 ms / max 1.31 ms (5 ms budget per frame, last 2000 frames); catch-up renders so far 0
+[dm]   150.959s [nvn] timing up to frame 4500: frame time p50 33.34 / p95 34.76 / max 35.53 ms (300 frames); frame work p50 33.27 / p95 34.68 / max 35.46 ms (300 frames); NVN submit+present p50 2.73 / p95 2.87 / max 3.40 ms (300 frames); GPU p50 10.77 / p95 10.85 / max 10.95 ms (300 frames);
+[dm]   150.959s [nvn] frame interval up to frame 4500: >16.7ms 300 / 300 frames, p99 35.26 ms
+[dm]   150.959s [nvn] on-screen up to frame 4500: 300 frames, dropped 0 (discarded 0), p99 33.35 ms; footprint 964 MiB; brightness -1.00; thermal -1
+[dm]   150.959s [nvn] vertex bindings up to frame 4500: per frame address lookups 0 / reused 0, vertex table writes 0 / skipped 0
+[dm]   150.959s [nvn] thread policy: main thread real-time computation 0.00 ms / period 0.00 ms, real-time policy not in effect, current priority 10 (base 10, policy 0); 31 worker threads QoS 0x21; present QoS 0
+[dm]   150.959s [nvn] packaged textures: first uploads 0, re-uploads on pool content change 0; write-protection faults 0, pages unprotected before host writes 0; missed 0 (cumulative)
+[dm]   150.992s [nvn] frame 4500: 64 functions 8908 calls
+[dm]   151.027s [vk] [perf] display timing: 9000 frames, 2 resyncs, 0 shown a vsync or more after their time (cumulative)
+[dm]   153.094s [vk] [mid603] generated 4561 input=1920x1080
+[dm]   157.093s [vk] [mid603] generated 4681 input=1920x1080
+[dm]   160.583s audio #0 device callbacks 32000: 240–240 frames each, 3.3 blocks queued on average at callback; in these 2000, 0 underruns, 0.0 ms zero-padded
+[dm]   160.604s audio #1 device callbacks 32000: 240–240 frames each, 3.8 blocks queued on average at callback; in these 2000, 0 underruns, 0.0 ms zero-padded
+[dm]   160.624s audren: render time mean 0.03 ms / max 0.83 ms (5 ms budget per frame, last 2000 frames); catch-up renders so far 0
+[dm]   160.959s [vk] replay up to present 4800: draws 4416070, skipped (no program 0, no target 0, no pipeline 0), passes 121828, clears folded 41431, dispatches 0, pipelines 2041; presents shown 4799, no image 0, never drawn 0; uniform updates landed 0 (superseded 0, shadows 0, CPU reads racing a GPU write 0), same targets kept 0, most draws in one pass 570
+[dm]   160.959s [vk] replay per frame (last 600): 1215 draws, replay 2.51 ms (descriptor sets 0.75, pipeline keys 0.36), queue submit 10.77 ms, uniform shadows 0 KB; GPU busy 10.76 ms; texture uploads 0.0 (0.00 MB, 0.00 ms); descriptor sets reused 1080120, new 778243, key arena bypasses 0 (collecting 0.43 ms, hashing 0.05, new ones 0.12), kept per stage 1929 a frame (memo differences 0)
+[dm]   160.959s [nvn] timing up to frame 4800: frame time p50 33.35 / p95 34.82 / max 36.29 ms (300 frames); frame work p50 33.28 / p95 34.72 / max 36.22 ms (300 frames); NVN submit+present p50 2.73 / p95 2.89 / max 3.45 ms (300 frames); GPU p50 10.76 / p95 10.86 / max 10.96 ms (300 frames);
+[dm]   160.959s [nvn] frame interval up to frame 4800: >16.7ms 300 / 300 frames, p99 35.68 ms
+[dm]   160.959s [nvn] on-screen up to frame 4800: 300 frames, dropped 0 (discarded 0), p99 33.34 ms; footprint 965 MiB; brightness -1.00; thermal -1
+[dm]   160.959s [nvn] vertex bindings up to frame 4800: per frame address lookups 0 / reused 0, vertex table writes 0 / skipped 0
+[dm]   160.959s [nvn] thread policy: main thread real-time computation 0.00 ms / period 0.00 ms, real-time policy not in effect, current priority 10 (base 10, policy 0); 31 worker threads QoS 0x21; present QoS 0
+[dm]   160.959s [nvn] packaged textures: first uploads 0, re-uploads on pool content change 0; write-protection faults 0, pages unprotected before host writes 0; missed 0 (cumulative)
+[dm]   160.993s [nvn] frame 4800: 64 functions 9143 calls
+[dm]   161.026s [vk] [perf] display timing: 9600 frames, 2 resyncs, 0 shown a vsync or more after their time (cumulative)
+[dm]   161.093s [vk] [mid603] generated 4801 input=1920x1080
+[dm]   165.091s [vk] [mid603] generated 4921 input=1920x1080
+[dm]   169.092s [vk] [mid603] generated 5041 input=1920x1080
+[dm]   170.583s audio #0 device callbacks 34000: 240–240 frames each, 3.3 blocks queued on average at callback; in these 2000, 0 underruns, 0.0 ms zero-padded
+[dm]   170.603s audio #1 device callbacks 34000: 240–240 frames each, 3.8 blocks queued on average at callback; in these 2000, 0 underruns, 0.0 ms zero-padded
+[dm]   170.623s audren: render time mean 0.04 ms / max 1.13 ms (5 ms budget per frame, last 2000 frames); catch-up renders so far 0
+[dm]   170.959s [nvn] timing up to frame 5100: frame time p50 33.32 / p95 34.27 / max 35.05 ms (300 frames); frame work p50 33.25 / p95 34.19 / max 35.00 ms (300 frames); NVN submit+present p50 2.71 / p95 2.88 / max 3.73 ms (300 frames); GPU p50 11.01 / p95 11.18 / max 11.21 ms (300 frames);
+[dm]   170.959s [nvn] frame interval up to frame 5100: >16.7ms 300 / 300 frames, p99 35.03 ms
+[dm]   170.959s [nvn] on-screen up to frame 5100: 300 frames, dropped 0 (discarded 0), p99 33.33 ms; footprint 965 MiB; brightness -1.00; thermal -1
+[dm]   170.959s [nvn] vertex bindings up to frame 5100: per frame address lookups 0 / reused 0, vertex table writes 0 / skipped 0
+[dm]   170.959s [nvn] thread policy: main thread real-time computation 0.00 ms / period 0.00 ms, real-time policy not in effect, current priority 10 (base 10, policy 0); 31 worker threads QoS 0x21; present QoS 0
+[dm]   170.959s [nvn] packaged textures: first uploads 0, re-uploads on pool content change 0; write-protection faults 0, pages unprotected before host writes 0; missed 0 (cumulative)
+[dm]   170.992s [nvn] frame 5100: 64 functions 8893 calls
+[dm]   171.025s [vk] [perf] display timing: 10200 frames, 2 resyncs, 0 shown a vsync or more after their time (cumulative)
+[dm]   173.091s [vk] [mid603] generated 5161 input=1920x1080
+[dm]   177.090s [vk] [mid603] generated 5281 input=1920x1080
+[dm]   180.583s audio #0 device callbacks 36000: 240–240 frames each, 3.3 blocks queued on average at callback; in these 2000, 0 underruns, 0.0 ms zero-padded
+[dm]   180.603s audio #1 device callbacks 36000: 240–240 frames each, 3.8 blocks queued on average at callback; in these 2000, 0 underruns, 0.0 ms zero-padded
+[dm]   180.623s audren: rendered 36000 frames, 0 of them not silent
+[dm]   180.623s audren: render time mean 0.03 ms / max 1.19 ms (5 ms budget per frame, last 2000 frames); catch-up renders so far 0
+[dm]   180.957s [vk] replay up to present 5400: draws 5156764, skipped (no program 0, no target 0, no pipeline 0), passes 137428, clears folded 46831, dispatches 0, pipelines 2041; presents shown 5399, no image 0, never drawn 0; uniform updates landed 0 (superseded 0, shadows 0, CPU reads racing a GPU write 0), same targets kept 0, most draws in one pass 576
+[dm]   180.957s [vk] replay per frame (last 600): 1234 draws, replay 2.43 ms (descriptor sets 0.69, pipeline keys 0.36), queue submit 10.23 ms, uniform shadows 0 KB; GPU busy 10.38 ms; texture uploads 0.0 (0.00 MB, 0.00 ms); descriptor sets reused 1250406, new 887500, key arena bypasses 0 (collecting 0.40 ms, hashing 0.05, new ones 0.11), kept per stage 2003 a frame (memo differences 0)
+[dm]   180.958s [nvn] timing up to frame 5400: frame time p50 33.29 / p95 34.13 / max 34.62 ms (300 frames); frame work p50 33.22 / p95 34.06 / max 34.56 ms (300 frames); NVN submit+present p50 2.57 / p95 2.87 / max 3.15 ms (300 frames); GPU p50 9.55 / p95 11.00 / max 11.14 ms (300 frames);
+[dm]   180.958s [nvn] frame interval up to frame 5400: >16.7ms 300 / 300 frames, p99 34.59 ms
+[dm]   180.958s [nvn] on-screen up to frame 5400: 300 frames, dropped 0 (discarded 0), p99 33.34 ms; footprint 965 MiB; brightness -1.00; thermal -1
+[dm]   180.958s [nvn] vertex bindings up to frame 5400: per frame address lookups 0 / reused 0, vertex table writes 0 / skipped 0
+[dm]   180.958s [nvn] thread policy: main thread real-time computation 0.00 ms / period 0.00 ms, real-time policy not in effect, current priority 10 (base 10, policy 0); 31 worker threads QoS 0x21; present QoS 0
+[dm]   180.958s [nvn] packaged textures: first uploads 0, re-uploads on pool content change 0; write-protection faults 0, pages unprotected before host writes 0; missed 0 (cumulative)
+[dm]   180.990s [nvn] frame 5400: 64 functions 7964 calls
+[dm]   181.023s [vk] [perf] display timing: 10800 frames, 2 resyncs, 0 shown a vsync or more after their time (cumulative)
+[dm]   181.090s [vk] [mid603] generated 5401 input=1920x1080
+[dm]   185.090s [vk] [mid603] generated 5521 input=1920x1080
+[dm]   189.089s [vk] [mid603] generated 5641 input=1920x1080
+[dm]   190.583s audio #0 device callbacks 38000: 240–240 frames each, 3.3 blocks queued on average at callback; in these 2000, 0 underruns, 0.0 ms zero-padded
+[dm]   190.603s audio #1 device callbacks 38000: 240–240 frames each, 3.8 blocks queued on average at callback; in these 2000, 0 underruns, 0.0 ms zero-padded
+[dm]   190.623s audren: render time mean 0.03 ms / max 0.78 ms (5 ms budget per frame, last 2000 frames); catch-up renders so far 0
+[dm]   190.957s [nvn] timing up to frame 5700: frame time p50 33.34 / p95 34.32 / max 34.88 ms (300 frames); frame work p50 33.28 / p95 34.25 / max 34.81 ms (300 frames); NVN submit+present p50 2.49 / p95 2.60 / max 3.32 ms (300 frames); GPU p50 9.09 / p95 9.25 / max 9.32 ms (300 frames);
+[dm]   190.957s [nvn] frame interval up to frame 5700: >16.7ms 300 / 300 frames, p99 34.63 ms
+[dm]   190.957s [nvn] on-screen up to frame 5700: 300 frames, dropped 0 (discarded 0), p99 33.34 ms; footprint 965 MiB; brightness -1.00; thermal -1
+[dm]   190.957s [nvn] vertex bindings up to frame 5700: per frame address lookups 0 / reused 0, vertex table writes 0 / skipped 0
+[dm]   190.957s [nvn] thread policy: main thread real-time computation 0.00 ms / period 0.00 ms, real-time policy not in effect, current priority 10 (base 10, policy 0); 31 worker threads QoS 0x21; present QoS 0
+[dm]   190.957s [nvn] packaged textures: first uploads 0, re-uploads on pool content change 0; write-protection faults 0, pages unprotected before host writes 0; missed 0 (cumulative)
+[dm]   190.990s [nvn] frame 5700: 64 functions 7720 calls
+[dm]   191.023s [vk] [perf] display timing: 11400 frames, 2 resyncs, 0 shown a vsync or more after their time (cumulative)
+[dm]   193.090s [vk] [mid603] generated 5761 input=1920x1080
+[dm]   194.736s oe focus state → 2
+[dm]   194.741s oe notification popped by the game: 15
+[dm]   196.856s audio suspended (background / interruption)
+[dm]   196.856s [nvn] graphics suspended: in-flight GPU work drained
+[dm]   217.381s [nvn] graphics resumed
+[dm]   217.401s audio resumed (foreground / interruption ended)
+[dm]   217.453s [vk] swapchain 1080x1920 format 37, 4 images, pre-rotated (transform 0x2; the window 1920x1080)
+[dm]   217.453s [vk] [perf] display timing: refresh 16.667 ms
+[dm]   217.455s oe focus state → 1
+[dm]   217.467s oe notification popped by the game: 15
+[dm]   217.480s [perf] window frame rate 60 fps
+[dm]   217.681s [longframe] frame 5877 (217.41 s) whole frame 20559.0 ms, submit+present 2.9 ms, GPU 8.7 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm]   217.681s [vk] [mid603] generated 5881 input=1920x1080
+[dm]   219.450s [vk] [mgs-425-submit] frame=5939 stick=0 early=1 pad_read_ms=9.380 read_queue_ms=21.778 queue_ms=0.024 blit_ms=2.706
+[dm]   219.547s [vk] [mgs-425-display] frame=5939 present_display_ms=42.187 pad_display_ms=76.075
+[dm]   219.616s [vk] [mgs-425-submit] frame=5944 stick=0 early=1 pad_read_ms=4.790 read_queue_ms=4.354 queue_ms=0.273 blit_ms=0.571
+[dm]   219.714s [vk] [mgs-425-display] frame=5944 present_display_ms=43.210 pad_display_ms=53.198
+[dm]   219.815s [vk] [mgs-425-submit] frame=5950 stick=0 early=1 pad_read_ms=2.670 read_queue_ms=18.628 queue_ms=0.021 blit_ms=1.323
+[dm]   219.915s [vk] [mgs-425-display] frame=5950 present_display_ms=43.489 pad_display_ms=66.130
+[dm]   220.083s [vk] [mgs-425-submit] frame=5958 stick=0 early=1 pad_read_ms=0.530 read_queue_ms=15.422 queue_ms=0.216 blit_ms=0.912
+[dm]   220.181s [vk] [mgs-425-display] frame=5958 present_display_ms=43.511 pad_display_ms=60.591
+[dm]   220.216s [vk] [mgs-425-submit] frame=5962 stick=0 early=1 pad_read_ms=3.950 read_queue_ms=31.354 queue_ms=0.024 blit_ms=1.405
+[dm]   220.250s [vk] [mgs-425-submit] frame=5963 stick=0 early=1 pad_read_ms=15.460 read_queue_ms=15.313 queue_ms=0.022 blit_ms=0.451
+[dm]   220.305s [vk] texture 256x128 nvn format 0x44 at 0x77f0f1d000: its pages were written, its bytes are as uploaded and the GPU wrote it: kept
+[dm]   220.315s [vk] [mgs-425-display] frame=5962 present_display_ms=42.810 pad_display_ms=79.543
+[dm]   220.347s [vk] [mgs-425-display] frame=5963 present_display_ms=42.746 pad_display_ms=73.992
+[dm]   220.417s [vk] [mgs-425-submit] frame=5968 stick=0 early=1 pad_read_ms=16.520 read_queue_ms=13.001 queue_ms=0.019 blit_ms=1.279
+[dm]   220.514s [vk] [mgs-425-display] frame=5968 present_display_ms=43.146 pad_display_ms=73.966
+[dm]   221.122s audio #0 device callbacks 40000: 240–240 frames each, 3.3 blocks queued on average at callback; in these 2000, 0 underruns, 0.0 ms zero-padded
+[dm]   221.143s audio #1 device callbacks 40000: 240–240 frames each, 3.8 blocks queued on average at callback; in these 2000, 0 underruns, 0.0 ms zero-padded
+[dm]   221.143s audren: render time mean 10.29 ms / max 20521.57 ms (5 ms budget per frame, last 2000 frames); catch-up renders so far 0
+[dm]   221.249s [vk] [mgs-425-submit] frame=5993 stick=0 early=1 pad_read_ms=13.960 read_queue_ms=24.181 queue_ms=0.236 blit_ms=1.344
+[dm]   221.347s [vk] [mgs-425-display] frame=5993 present_display_ms=43.009 pad_display_ms=82.730
+[dm]   221.482s [vk] replay up to present 6000: draws 5845106, skipped (no program 0, no target 0, no pipeline 0), passes 152638, clears folded 52036, dispatches 0, pipelines 2041; presents shown 5999, no image 0, never drawn 0; uniform updates landed 0 (superseded 0, shadows 0, CPU reads racing a GPU write 0), same targets kept 0, most draws in one pass 576
+[dm]   221.482s [vk] replay per frame (last 600): 1147 draws, replay 2.38 ms (descriptor sets 0.64, pipeline keys 0.36), queue submit 8.71 ms, uniform shadows 0 KB; GPU busy 8.92 ms; texture uploads 0.0 (0.00 MB, 0.00 ms); descriptor sets reused 1391197, new 983045, key arena bypasses 0 (collecting 0.36 ms, hashing 0.04, new ones 0.11), kept per stage 1901 a frame (memo differences 0)
+[dm]   221.482s [vk] images: 1541 live, 400 MB of textures, 219 evicted so far (a newer texture over their memory)
+[dm]   221.483s [nvn] timing up to frame 6000: frame time p50 33.38 / p95 34.74 / max 20559.02 ms (300 frames); frame work p50 33.31 / p95 34.68 / max 20558.95 ms (300 frames); NVN submit+present p50 2.36 / p95 3.10 / max 12.19 ms (300 frames); GPU p50 8.67 / p95 9.05 / max 9.18 ms (300 frames);
+[dm]   221.483s [nvn] frame interval up to frame 6000: >16.7ms 300 / 300 frames, p99 40.91 ms
+[dm]   221.483s [nvn] on-screen up to frame 6000: 289 frames, dropped 0 (discarded 0), p99 33.34 ms; footprint 968 MiB; brightness -1.00; thermal -1
+[dm]   221.483s [nvn] vertex bindings up to frame 6000: per frame address lookups 0 / reused 0, vertex table writes 0 / skipped 0
+[dm]   221.483s [nvn] thread policy: main thread real-time computation 0.00 ms / period 0.00 ms, real-time policy not in effect, current priority 10 (base 10, policy 0); 33 worker threads QoS 0x21; present QoS 0
+[dm]   221.483s [nvn] packaged textures: first uploads 0, re-uploads on pool content change 0; write-protection faults 0, pages unprotected before host writes 0; missed 0 (cumulative)
+[dm]   221.514s [nvn] frame 6000: 64 functions 7471 calls
+[dm]   221.582s [vk] [perf] display timing: 12000 frames, 2 resyncs, 0 shown a vsync or more after their time (cumulative)
+[dm]   221.614s [vk] [perf] display timing: refresh 16.670 ms
+[dm]   221.681s [vk] [mid603] generated 6001 input=1920x1080
+[dm]   222.716s [vk] [mgs-425-submit] frame=6037 stick=0 early=1 pad_read_ms=6.660 read_queue_ms=29.019 queue_ms=0.274 blit_ms=0.909
+[dm]   222.814s [vk] [mgs-425-display] frame=6037 present_display_ms=43.584 pad_display_ms=80.445
+[dm]   223.049s [vk] [mgs-425-submit] frame=6047 stick=0 early=1 pad_read_ms=7.250 read_queue_ms=10.284 queue_ms=0.266 blit_ms=1.278
+[dm]   223.147s [vk] [mgs-425-display] frame=6047 present_display_ms=43.216 pad_display_ms=62.294
+[dm]   223.614s [vk] [perf] display timing: refresh 16.667 ms
+[dm]   223.640s save commit #27: /data/user/0/org.nx2a.t0100d0b01c4f4000/files/save.work swapped atomically into /data/user/0/org.nx2a.t0100d0b01c4f4000/files/save (0 save writes so far) (clone + swap 5449 us, since this transaction's first write 0 us)
+[dm]   225.680s [vk] [mid603] generated 6121 input=1920x1080
+[dm]   226.360s [longframe] frame 6138 (226.14 s) whole frame 58.6 ms, submit+present 4.8 ms, GPU 9.3 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm]   226.781s [longframe] frame 6151 (226.54 s) whole frame 48.9 ms, submit+present 0.3 ms, GPU 0.2 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm]   226.912s [longframe] frame 6155 (226.68 s) whole frame 55.8 ms, submit+present 2.8 ms, GPU 6.4 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm]   227.267s [longframe] frame 6166 (227.05 s) whole frame 76.6 ms, submit+present 21.0 ms, GPU 8.4 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm]   227.400s fs mount cache: → /data/user/0/org.nx2a.t0100d0b01c4f4000/files/temp_cache0
+[dm]   227.467s [longframe] frame 6170 (227.18 s) whole frame 63.4 ms, submit+present 0.5 ms, GPU 0.2 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm]   227.649s [longframe] frame 6176 (227.44 s) whole frame 143.1 ms, submit+present 24.4 ms, GPU 5.4 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm]   228.744s [longframe] frame 6209 (228.52 s) whole frame 67.4 ms, submit+present 3.7 ms, GPU 4.0 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm]   229.750s save commit #28: /data/user/0/org.nx2a.t0100d0b01c4f4000/files/save.work swapped atomically into /data/user/0/org.nx2a.t0100d0b01c4f4000/files/save (1 save writes so far) (clone + swap 11389 us, since this transaction's first write 23520 us)
+[dm]   229.755s save commit #29: /data/user/0/org.nx2a.t0100d0b01c4f4000/files/save.work swapped atomically into /data/user/0/org.nx2a.t0100d0b01c4f4000/files/save (2 save writes so far) (clone + swap 4404 us, since this transaction's first write 4577 us)
+[dm]   229.775s save commit #30: /data/user/0/org.nx2a.t0100d0b01c4f4000/files/save.work swapped atomically into /data/user/0/org.nx2a.t0100d0b01c4f4000/files/save (3 save writes so far) (clone + swap 9861 us, since this transaction's first write 20281 us)
+[dm]   229.781s [vk] [mid603] generated 6241 input=1920x1080
+[dm]   229.787s save commit #31: /data/user/0/org.nx2a.t0100d0b01c4f4000/files/save.work swapped atomically into /data/user/0/org.nx2a.t0100d0b01c4f4000/files/save (4 save writes so far) (clone + swap 11563 us, since this transaction's first write 11719 us)
+[dm]   229.824s oe::ExecuteProgram(3, 66 bytes of parameters): starting org.nx2a.t0100d0b01c4f4000p3 and ending this program
+[dm] CRASH sig=6 addr=0x27a000004371 pc=libc.so+0x527b4(abort+0xa8) lr=libc.so+0x52788(abort+0x7c) sp=0x779084ee30 thread 0x4398 'd0b01c4f4000:p2'
+x0=0 x1=0x4398 x2=0x6 x3=0x779084ee50 x4=0x68451f3963646b68 x5=0x68451f3963646b68
+x6=0x68451f3963646b68 x7=0x7f7f7f7f7f7f7f7f x8=0xf0 x9=0x7c1f02eb28 x10=0x1 x11=0x7c1f06e84c
+x12=0x779084dcc0 x13=0xa6 x14=0x779084dd70 x15=0x102f9fbfc4 x16=0x7c1f0d6d68 x17=0x7c1f0b24e0
+x18=0x7861336000 x19=0x4371 x20=0x4398 x21=0xffffffff x22=0x7861def000 x23=0x790beb061e
+x24=0x790c816000 x25=0x790beaf04c x26=0x790bebe1d6 x27=0x790bea28d4 x28=0x790bea0bd8 
+[dm] [vk] no pipeline was being built
+[dm] *x3: 0 0xffffffff 0x27a000004371 0 0 0
+[dm] *x9: 0x10000000 0 0 0 0 0x1
+[dm] *x12: 0x779084dd30 0xfbefc0c4d68dc 0 0x8060180680601806 0xb400007939e5f6b1 0x779084dd70
+[dm] *x14: 0x632e646165726874 0x205d313733313a63 0x6166206b63656843 0x6946203a64656c69 0x546b63617453646e 0x72203e202928706f
+[dm] *x16: libc.so+0xa54e0(getuid+0) libc.so+0x6874c(getauxval+0) 0 libc.so+0x4bac0 libc.so+0x637a0(strtol+0) libc.so+0x4d77c(sysconf+0)
+[dm] *x17: 0xd28015c8d503245f 0xb140041fd4000001 0x54fffca8da809400 0xd503201fd65f03c0 0xd2801608d503245f 0xb140041fd4000001
+[dm] *x18: 0 0 0 0 0 0
+[dm] *x22: 0x7c1d18b090 0x7861deecb0 0xb400007959e71310 0 0 0x318e7b8172213e3b
+[dm] *x24: 0x2b 0 0 libart.so+0x806a78(_ZTVN3art21RuntimeArgumentMapKeyIbEE+0x10) 0x2c 0xb400007939e5ee88
+[dm] *x28: 0x65746e696572202c 0x61635f7465727072 0x2a64696f763c7473 0x727450736c74283e 0x5f6b636174732e5f 0x6320003d29646e65
+[dm] bt: libart.so+0x6182f8(_ZN3art7Runtime5AbortEPKc+0x7c) libbase.so+0x17118 libbase.so+0x1664c(_ZN7android4base10LogMessageD1Ev+0x168) libart.so+0x65c8f8(_ZN3art6Thread12InitStackHwmEv+0x5a8) libart.so+0x65a230(_ZN3art6Thread4InitEPNS_10ThreadListEPNS_9JavaVMExtEPNS_9JNIEnvExtE+0xc8) libart.so+0x65c9e0(_ZN3art6Thread6AttachEPKcbP8_jobjectb+0xbc) libart.so+0x61788c(_ZN3art7Runtime19AttachCurrentThreadEPKcbP8_jobjectb+0x64) libart.so+0x45bb74 libmgs2.so+0x135d80 libmgs2.so+0xf0e5c main+0x9190b0 main+0xad3f0 main+0x8ef25c main+0x53168 main+0x34777c main+0x3471bc main+0x3477b0 main+0x34ac14 main+0x34777c main+0x3471bc main+0xe63d94 main+0x947e54 main+0x4978 main+0x121804 sdk+0x1423f4 sdk+0x138130 sdk+0x13e094 libmgs2.so+0x1bdeb0
+[dm] fp=0x779084eed0  0x100 bytes below sp:
+[dm]   ffffff00fffffbdf 318e7b8172213e3b 779084ed90 666ffc1560cb60
+[dm]   b 2 0 7c1f06f5f0
+[dm]   5d313733313a6363 20 fffffffffffffbdf 318e7b8172213e3b
+[dm]   779084ee00 65dcfc1560cc3c 790beaf04c 46f3f9124746d0
+[dm]   790c816000 790beb061e 7861def000 2
+[dm]   779084eee8 0 6 0
+[dm]   b400007939e5f6b1 318e7b8172213e3b 779084eed0 4551fc1f05f74c
+[dm]   7861def000 b400007a59e44870 779084efc9 b400007999e881a0
+[dm] stack scan sp=0x779084ee30: [-232]libsigchain.so+0x2b60(_ZN3art13__sigprocmaskI8sigset_tEEiiPKT_PS2_PFiiS4_S5_E+0xf4) [-200]libc.so+0x625f0(sigprocmask64+0) [-152]libsigchain.so+0x2c3c(sigprocmask64+0x80) [-144]libart.so+0xaf04c [-136]libartbase.so+0x266d0 [-128]libart.so+0xa16000(_ZN3art18RuntimeArgumentMap13LowMemoryModeE+0x8) [-40]libc.so+0x5274c(abort+0x40) [+24]libbase.so+0x16f9c [+168]libart.so+0x6182f8(_ZN3art7Runtime5AbortEPKc+0x7c) [+248]libbase.so+0x17118 [+256]libart.so+0xa0bd8 [+264]libart.so+0xa28d4 [+280]libart.so+0xaf04c [+312]libart.so+0xcc124 [+336]libart.so+0xcc124 [+344]libart.so+0xaf04c [+376]libbase.so+0x1664c(_ZN7android4base10LogMessageD1Ev+0x168) [+400]libc++.so+0xb1e90 [+456]libart.so+0x65c8f8(_ZN3art6Thread12InitStackHwmEv+0x5a8) [+472]libart.so+0xcc124 [+648]libart.so+0x65a230(_ZN3art6Thread4InitEPNS_10ThreadListEPNS_9JavaVMExtEPNS_9JNIEnvExtE+0xc8) [+672]libart.so+0xa15000 [+680]libc.so+0xcbf90(stderr+0) [+688]libart.so+0xa16000(_ZN3art18RuntimeArgumentMap13LowMemoryModeE+0x8) [+744]libc++.so+0x4de98(_Znwm+0x20) [+760]libc.so+0x3e210(malloc+0x2c) [+792]libart.so+0x65c9e0(_ZN3art6Thread6AttachEPKcbP8_jobjectb+0xbc) [+936]libart.so+0x61788c(_ZN3art7Runtime19AttachCurrentThreadEPKcbP8_jobjectb+0x64) [+960]main+0x148ee10 [+968]libc.so+0xcbf90(stderr+0) [+1048]libc.so+0xcbee8(__sF+0x130) [+1080]libc.so+0x43850 [+1112]libart.so+0x45bb74 [+1136]main+0x148ee10 [+1144]libc.so+0xcbf90(stderr+0) [+1224]libmgs2.so+0x135d80 [+1232]libc.so+0xcbee8(__sF+0x130) [+1272]libmgs2.so+0xced000 [+1288]libc.so+0x63794(atoi+0x18) [+1304]libmgs2.so+0xf0e5c
+[dm] handle table use 34 / 4096, threads created so far 58
+[dm] same-core preemption yields 0, total 0.0 ms, hit the cap 0 times
+[dm] thread 0x1022 'FMOD file thread' priority 40 core 2 mask 0x4 CPU 1.17s svc 20953  created at tick 0 (211.5 s ago) waits:running/not waiting addr=0 last svc 0xb lr=sdk+0xc43010
+[dm]   0x1022 registers pc=0x7c1f0b33ec x0=0xfffffffffffffffc x1=0 x2=0x18 x3=0x102f9f1f50 x4=0xffffffffffffff x5=0x186e5c x6=0x10 x7=0x7f7f7f7f7f7f7f7f x8=0x65 x9=0 x10=0x1f174f7f x11=0x3b9ac9ff x12=0x7c2cf31030 x13=0x7fffffff x14=0x186e5c x15=0x102f9fabf8 x16=0x78984482d8 x17=0x7c1f0b33e0 x18=0x78f5ce2000 x19=0xb400007a2a249360 x20=0x2ece8398597 x21=0x3b9aca00 x22=0x186a0 x23=0x10 x24=0x4e20 x25=0x44b82fa09b5a53 x26=0x78f664fff8 x27=0x7898e16000 x28=0x7790447c30
+[dm]   0x1022 x19 → 128 bytes from 0xb400007a2a249360: 00001022 00000000 0000007e 00000000 632f1040 00000078 a362e008 00000077 90447fe0 00000077 00000028 00000002 00000004 00000000 a866c45d 000002bb 00000000 00000000 00000000 00000000 00000001 00000000 00000000 00000000 f664fcb0 00000078 00000000 00000000 00000000 00000000 00000000 00000000 
+[dm]   0x1022 backtrace: sdk+0x13e094
+[dm] thread 0x1021 'FMOD nonblocking thread (0)' priority 40 core 2 mask 0x4 CPU 0.02s svc 26  created at tick 0 (211.5 s ago) waits:condvar addr=0x780c2fe964 lock word 0 condvar key 0x780c2fe968=0x1 wait #342903 last svc 0x1c lr=sdk+0xc432fc
+[dm]   0x1021 waited-for object, 64 bytes from 0x780c2fe960: 7fffffff 00000000 00000001 b5ad292d 00000030 00000000 0c2fe978 00000078 0c2fe978 00000078 00000001 00000000 7fffffff 00000000 00000000 fafae382 
+[dm]   0x1021 backtrace: sdk+0x1360dc main+0x223808 sdk+0x13e094
+[dm] thread 0x1020 'SdTune_Thread' priority 44 core 1 mask 0x6 CPU 0.67s svc 8068  created at tick 0 (229.1 s ago) waits:running/not waiting addr=0x786b579508 last svc 0xb lr=sdk+0xc43010
+[dm]   0x1020 registers pc=0x7c1f0b33ec x0=0xfffffffffffffffc x1=0 x2=0x18 x3=0x102f9df350 x4=0xffffffffffffff x5=0x186e5a x6=0 x7=0x786b9f5fd8 x8=0x65 x9=0 x10=0x1ee46368 x11=0x3b9ac9ff x12=0x7c2cf31030 x13=0x7fffffff x14=0x186e5a x15=0x102f9eb1ad x16=0x78984482d8 x17=0x7c1f0b33e0 x18=0x7751ee6000 x19=0xb400007a2a0178a0 x20=0x2ece82ad810 x21=0x3b9aca00 x22=0x186a0 x23=0xf x24=0x4e20 x25=0x44b82fa09b5a53 x26=0x786b558c78 x27=0x7898e16000 x28=0x779cb5ab70
+[dm]   0x1020 x19 → 128 bytes from 0xb400007a2a0178a0: 00001020 00000000 00000070 00000000 632f1040 00000078 a33fe000 00000077 9cb5afe0 00000077 0000002c 00000001 00000006 00000000 8e682faa 000002b7 00000000 00000000 00000000 00000000 00000001 00000000 00000000 00000000 52b5fcb0 00000077 00000010 00000000 00000000 00000000 00000000 00000000 
+[dm]   0x1020 backtrace: sdk+0x50f3f0 sdk+0x53e370 main+0x45880 main+0x121804 sdk+0x1423f4 sdk+0x138130 sdk+0x13e094
+[dm] thread 0x101e 'SdHdd_Thread' priority 44 core 1 mask 0x6 CPU 0.85s svc 14291  created at tick 0 (229.1 s ago) waits:running/not waiting addr=0 last svc 0xb lr=sdk+0xc43010
+[dm]   0x101e registers pc=0x7c1f0b33ec x0=0xfffffffffffffffc x1=0 x2=0x18 x3=0x102f9cc750 x4=0xffffffffffffff x5=0x186e58 x6=0x781c679a60 x7=0 x8=0x65 x9=0 x10=0x1eb60c9d x11=0x3b9ac9ff x12=0x7c2cf31030 x13=0x7fffffff x14=0x186e58 x15=0x102f9dcde9 x16=0x78984482d8 x17=0x7c1f0b33e0 x18=0x7754136000 x19=0xb400007a2a015870 x20=0x2ece833d001 x21=0x3b9aca00 x22=0x186a0 x23=0x10 x24=0x4e20 x25=0x44b82fa09b5a53 x26=0x786b56ef18 x27=0x7898e16000 x28=0x7797e0bb80
+[dm]   0x101e x19 → 128 bytes from 0xb400007a2a015870: 0000101e 00000000 0000006f 00000000 632f1040 00000078 a33f9000 00000077 97e0bfe0 00000077 0000002c 00000001 00000006 00000000 8e65a849 000002b7 00000000 00000000 00000000 00000000 00000001 00000000 00000000 00000000 54defcb0 00000077 00000000 00000000 00000000 00000000 00000000 00000000 
+[dm]   0x101e backtrace: sdk+0x50f3f0 sdk+0x53e370 main+0x4baa8 main+0x121804 sdk+0x1423f4 sdk+0x138130 sdk+0x13e094
+[dm] thread 0x101f 'DLPFS' priority 44 core 1 mask 0x6 CPU 0.00s svc 1  created at tick 0 (229.1 s ago) waits:condvar addr=0x786b51deec lock word 0 condvar key 0x786b51def4=0x1 wait #60 last svc 0x1c lr=sdk+0xc432fc
+[dm]   0x101f waited-for object, 64 bytes from 0x786b51dee0: 00000000 00000000 00000001 00000000 00000001 00000001 6b51dee8 00000078 00000001 00000000 000001f8 00000000 00000000 00040000 00040004 00000004 
+[dm]   0x101f backtrace: sdk+0x140f4c main+0x739740 main+0x121804 sdk+0x1423f4 sdk+0x138130 sdk+0x13e094
+[dm] thread 0x101d 'Acoust_Thread' priority 44 core 1 mask 0x6 CPU 2.00s svc 10714  created at tick 0 (229.1 s ago) waits:running/not waiting addr=0x77a39d6914 last svc 0xb lr=sdk+0xc43010
+[dm]   0x101d registers pc=0x7c1f0b33ec x0=0xfffffffffffffffc x1=0 x2=0x18 x3=0x102f9df350 x4=0xffffffffffffff x5=0x186e5a x6=0 x7=0x779fc9880c x8=0x65 x9=0 x10=0x1ef9a4e5 x11=0x3b9ac9ff x12=0x7c2cf31030 x13=0x7fffffff x14=0x186e5a x15=0x102f9f1a27 x16=0x78984482d8 x17=0x7c1f0b33e0 x18=0x775580e000 x19=0xb400007a2a01b290 x20=0x2ece8b4717c x21=0x3b9aca00 x22=0x186a0 x23=0x10 x24=0x4e20 x25=0x44b82fa09b5a53 x26=0x786b30d000 x27=0x7898e16000 x28=0x779fc98b70
+[dm]   0x101d x19 → 128 bytes from 0xb400007a2a01b290: 0000101d 00000000 0000006c 00000000 632f1040 00000078 a2e14000 00000077 9fc98fe0 00000077 0000002c 00000001 00000006 00000000 8dd9a871 000002b7 00000000 00000000 00000000 00000000 00000001 00000000 00000000 00000000 55ef5cb0 00000077 00000078 00000000 00000000 00000000 00000000 00000000 
+[dm]   0x101d backtrace: sdk+0x50f3f0 sdk+0x53e370 main+0xafcdc main+0x121804 sdk+0x1423f4 sdk+0x138130 sdk+0x13e094
+[dm] thread 0x101c 'FMOD Studio bank load thread' priority 44 core 2 mask 0x4 CPU 0.03s svc 916  created at tick 0 (229.2 s ago) waits:condvar addr=0x77a1f697e4 lock word 0 condvar key 0x77a1f697e8=0x1 wait #358590 last svc 0x1c lr=sdk+0xc432fc
+[dm]   0x101c waited-for object, 64 bytes from 0x77a1f697e0: 7fffffff 00000000 00000001 00290000 00000028 00000000 65670101 00000000 00000000 34303030 00000000 00000000 00000000 30323065 646d2e36 0000006e 
+[dm]   0x101c backtrace: sdk+0x1360dc main+0x223808 sdk+0x13e094
+[dm] thread 0x101b 'FMOD Studio sample load thread' priority 44 core 2 mask 0x4 CPU 0.00s svc 12  created at tick 0 (229.2 s ago) waits:condvar addr=0x77a1f696c4 lock word 0 condvar key 0x77a1f696c8=0x1 wait #348743 last svc 0x1c lr=sdk+0xc432fc
+[dm]   0x101b waited-for object, 64 bytes from 0x77a1f696c0: 7fffffff 00000000 00000001 00000000 00000030 00000000 a1f696d8 00000077 a1f696d8 00000077 38343001 00000000 7fffffff 00000000 00000000 6e646d2e 
+[dm]   0x101b backtrace: sdk+0x1360dc main+0x223808 sdk+0x13e094
+[dm] thread 0x101a 'FMOD mixer thread' priority 32 core 2 mask 0x4 CPU 2.97s svc 19658  created at tick 0 (229.2 s ago) waits:sync object addr=0x77a1f68e20 last svc 0x18 lr=sdk+0xc4324c
+[dm]   0x101a backtrace: main+0x224470 sdk+0x13e094
+[dm] thread 0x1019 'FMOD stream thread' priority 36 core 2 mask 0x4 CPU 7.22s svc 19961  created at tick 0 (229.2 s ago) waits:running/not waiting addr=0 last svc 0xb lr=sdk+0xc43010
+[dm]   0x1019 registers pc=0x7c1f0b33ec x0=0xfffffffffffffffc x1=0 x2=0x18 x3=0x102f9f1f50 x4=0xffffffffffffff x5=0x186e5c x6=0x77a3653444 x7=0 x8=0x65 x9=0 x10=0x1f284319 x11=0x3b9ac9ff x12=0x7c2cf31030 x13=0x7fffffff x14=0x186e5c x15=0x102f9fff4a x16=0x78984482d8 x17=0x7c1f0b33e0 x18=0x7759e7c000 x19=0xb400007a2a00f7e0 x20=0x2ece84a7931 x21=0x3b9aca00 x22=0x186a0 x23=0x10 x24=0x4e20 x25=0x44b82fa09b5a53 x26=0x78507a1ff8 x27=0x7898e16000 x28=0x77961bcc30
+[dm]   0x1019 x19 → 128 bytes from 0xb400007a2a00f7e0: 00001019 00000000 00000068 00000000 632f1040 00000078 a2afa008 00000077 961bcfe0 00000077 00000024 00000002 00000004 00000000 8cf0a0ae 000002b7 00000000 00000000 00000000 00000000 00000001 00000000 00000000 00000000 507a1cb0 00000078 00000000 00000000 00000000 00000000 00000000 00000000 
+[dm]   0x1019 backtrace: sdk+0x13e094
+[dm] thread 0x1016 'Thread_0x000000786A195890' priority 44 core 0 mask 0x3 CPU 0.00s svc 1  created at tick 0 (229.2 s ago) waits:condvar addr=0x77a28b3268 lock word 0 condvar key 0x77a28b3274=0x1 wait #43 last svc 0x1c lr=sdk+0xc432fc
+[dm]   0x1016 waited-for object, 64 bytes from 0x77a28b3260: 00000000 00000000 00000000 00000000 00000001 00000001 00000000 00020000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 
+[dm]   0x1016 backtrace: sdk+0x1320d4 main+0x322d70 main+0x3438d0 main+0x343d7c main+0x343d0c main+0x3228a8 sdk+0x138130 sdk+0x13e094
+[dm] thread 0x1015 'Thread_0x000000786A195890' priority 44 core 0 mask 0x3 CPU 0.00s svc 1  created at tick 0 (229.2 s ago) waits:condvar addr=0x77a289a268 lock word 0 condvar key 0x77a289a274=0x1 wait #44 last svc 0x1c lr=sdk+0xc432fc
+[dm]   0x1015 waited-for object, 64 bytes from 0x77a289a260: 00000000 00000000 00000000 00000000 00000001 00000001 00000000 00020000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 
+[dm]   0x1015 backtrace: sdk+0x1320d4 main+0x322d70 main+0x3438d0 main+0x343d7c main+0x343d0c main+0x3228a8 sdk+0x138130 sdk+0x13e094
+[dm] thread 0x1014 'Thread_0x00000078982E82FC' priority 37 core 0 mask 0x1 CPU 1.89s svc 0  created at tick 0 (229.2 s ago) waits:running/not waiting addr=0 last svc 0 lr=?+0
+[dm]   0x1014 registers pc=0x7c1f05bb34 x0=0xfffffffffffffffc x1=0x89 x2=0xfffffffe x3=0x7793489de8 x4=0 x5=0xffffffff x6=0xffffffff x7=0 x8=0x62 x9=0x318e7b8172213e3b x10=0xc90 x11=0x3b9ac9ff x12=0x7c2cf31020 x13=0x7fffffff x14=0x186e5c x15=0x102f9f426b x16=0x7c1f0d6db0 x17=0x7c1f05bb10 x18=0x7761262000 x19=0xfffffffe x20=0x7793489de8 x21=0xb400007929e6d730 x22=0x89 x23=0x7853e08fb0 x24=0x7853e09000 x25=0x6e x26=0x78985247dc x27=0 x28=0x7898528888
+[dm]   0x1014 x20 → 128 bytes from 0x7793489de8: 00000c90 00000000 1f9a6aba 00000000 72213e3b 318e7b81 93489e50 00000077 1f06e3d8 007dab7c 00000000 00000000 98528818 00000078 00000000 00000000 00000001 00000000 00000000 00000000 fffffffe 00000000 29e6d730 b4000079 93489eb0 00000077 93489ea0 00000077 1f06e2c4 0047817c 9852888c 00000078 
+[dm]   0x1014 backtrace: sdk+0x138130 sdk+0x13e094
+[dm] thread 0x1013 'FS_HDD' priority 44 core 1 mask 0x6 CPU 0.16s svc 987  created at tick 0 (229.3 s ago) waits:condvar addr=0x786b9f5dc4 lock word 0 condvar key 0x786b9f5dcc=0x1 wait #357324 last svc 0x1c lr=sdk+0xc432fc
+[dm]   0x1013 waited-for object, 64 bytes from 0x786b9f5dc0: 00000001 00000000 00000001 00000001 6b9f5dc0 00000078 00000000 00000000 00000000 00000000 6b9f6960 00000078 00000000 00000000 00000000 00000000 
+[dm]   0x1013 backtrace: sdk+0x140f4c main+0x1027ac main+0x121804 sdk+0x1423f4 sdk+0x138130 sdk+0x13e094
+[dm] thread 0x1012 'CDBIOS_NORMAL' priority 44 core 1 mask 0x6 CPU 0.31s svc 293  created at tick 0 (229.3 s ago) waits:condvar addr=0x786b9aae7c lock word 0 condvar key 0x786b9aae84=0x1 wait #358728 last svc 0x1c lr=sdk+0xc432fc
+[dm]   0x1012 waited-for object, 64 bytes from 0x786b9aae70: 00000000 00000001 00000001 00000000 00000001 00000001 6b9aae78 00000078 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 
+[dm]   0x1012 backtrace: sdk+0x140f4c main+0x100fec main+0x121804 sdk+0x1423f4 sdk+0x138130 sdk+0x13e094
+[dm] thread 0x1011 'CDBIOS_HIGH' priority 44 core 1 mask 0x6 CPU 0.65s svc 1951  created at tick 0 (229.3 s ago) waits:condvar addr=0x786b9aae5c lock word 0 condvar key 0x786b9aae64=0x1 wait #357566 last svc 0x1c lr=sdk+0xc432fc
+[dm]   0x1011 waited-for object, 64 bytes from 0x786b9aae50: 00000000 00000001 00000001 00000000 00000001 00000001 6b9aae58 00000078 00000000 00000001 00000001 00000000 00000001 00000001 6b9aae78 00000078 
+[dm]   0x1011 backtrace: sdk+0x140f4c main+0x100fec main+0x121804 sdk+0x1423f4 sdk+0x138130 sdk+0x13e094
+[dm] thread 0x1010 'Taskset2Thread2' priority 44 core 0 mask 0x7 CPU 0.01s svc 4  created at tick 0 (229.3 s ago) waits:address addr=0x77a05e33b8 last svc 0x34 lr=sdk+0xc435e8
+[dm]   0x1010 waited-for object, 64 bytes from 0x77a05e33b0: 00000000 00000000 00000001 00000000 00000001 00000000 a2214007 00000077 a2214007 00000077 00000000 00000001 a2255007 00000077 a2255007 00000077 
+[dm]   0x1010 backtrace: main+0x120120 main+0x121804 sdk+0x1423f4 sdk+0x138130 sdk+0x13e094
+[dm] thread 0x100f 'Taskset2Thread1' priority 44 core 0 mask 0x7 CPU 0.00s svc 5  created at tick 0 (229.3 s ago) waits:address addr=0x77a05e33b8 last svc 0x34 lr=sdk+0xc435e8
+[dm]   0x100f waited-for object, 64 bytes from 0x77a05e33b0: 00000000 00000000 00000001 00000000 00000001 00000000 a2214007 00000077 a2214007 00000077 00000000 00000001 a2255007 00000077 a2255007 00000077 
+[dm]   0x100f backtrace: main+0x120120 main+0x121804 sdk+0x1423f4 sdk+0x138130 sdk+0x13e094
+[dm] thread 0x100e 'Taskset2Thread0' priority 44 core 0 mask 0x7 CPU 0.02s svc 4  created at tick 0 (229.3 s ago) waits:address addr=0x77a05e33b8 last svc 0x34 lr=sdk+0xc435e8
+[dm]   0x100e waited-for object, 64 bytes from 0x77a05e33b0: 00000000 00000000 00000001 00000000 00000001 00000000 a2214007 00000077 a2214007 00000077 00000000 00000001 a2255007 00000077 a2255007 00000077 
+[dm]   0x100e backtrace: main+0x120120 main+0x121804 sdk+0x1423f4 sdk+0x138130 sdk+0x13e094
+[dm] thread 0x100d 'Taskset1Thread2' priority 44 core 0 mask 0x7 CPU 1.93s svc 68016  created at tick 0 (229.3 s ago) waits:address addr=0x77a05e3308 last svc 0x34 lr=sdk+0xc435e8
+[dm]   0x100d waited-for object, 64 bytes from 0x77a05e3300: 00000000 00000000 00000001 00000000 00000001 00000000 a2151007 00000077 a2151007 00000077 00000000 00000001 a2192007 00000077 a2192007 00000077 
+[dm]   0x100d backtrace: main+0x120120 main+0x121804 sdk+0x1423f4 sdk+0x138130 sdk+0x13e094
+[dm] thread 0x100c 'Taskset1Thread1' priority 44 core 0 mask 0x7 CPU 1.93s svc 66872  created at tick 0 (229.3 s ago) waits:address addr=0x77a05e3308 last svc 0x34 lr=sdk+0xc435e8
+[dm]   0x100c waited-for object, 64 bytes from 0x77a05e3300: 00000000 00000000 00000001 00000000 00000001 00000000 a2151007 00000077 a2151007 00000077 00000000 00000001 a2192007 00000077 a2192007 00000077 
+[dm]   0x100c backtrace: main+0x120120 main+0x121804 sdk+0x1423f4 sdk+0x138130 sdk+0x13e094
+[dm] thread 0x100b 'Taskset1Thread0' priority 44 core 0 mask 0x7 CPU 1.92s svc 67338  created at tick 0 (229.3 s ago) waits:address addr=0x77a05e3308 last svc 0x34 lr=sdk+0xc435e8
+[dm]   0x100b waited-for object, 64 bytes from 0x77a05e3300: 00000000 00000000 00000001 00000000 00000001 00000000 a2151007 00000077 a2151007 00000077 00000000 00000001 a2192007 00000077 a2192007 00000077 
+[dm]   0x100b backtrace: main+0x120120 main+0x121804 sdk+0x1423f4 sdk+0x138130 sdk+0x13e094
+[dm] thread 0x100a 'Taskset0Thread2' priority 44 core 0 mask 0x7 CPU 2.28s svc 52257  created at tick 0 (229.3 s ago) waits:address addr=0x77a05e3258 last svc 0x34 lr=sdk+0xc435e8
+[dm]   0x100a waited-for object, 64 bytes from 0x77a05e3250: 00000000 00000000 00000001 00000000 00000001 00000000 a208e007 00000077 a208e007 00000077 00000000 00000001 a20cf007 00000077 a20cf007 00000077 
+[dm]   0x100a backtrace: main+0x120120 main+0x121804 sdk+0x1423f4 sdk+0x138130 sdk+0x13e094
+[dm] thread 0x1009 'Taskset0Thread1' priority 44 core 0 mask 0x7 CPU 2.29s svc 52396  created at tick 0 (229.3 s ago) waits:address addr=0x77a05e3258 last svc 0x34 lr=sdk+0xc435e8
+[dm]   0x1009 waited-for object, 64 bytes from 0x77a05e3250: 00000000 00000000 00000001 00000000 00000001 00000000 a208e007 00000077 a208e007 00000077 00000000 00000001 a20cf007 00000077 a20cf007 00000077 
+[dm]   0x1009 backtrace: main+0x120120 main+0x121804 sdk+0x1423f4 sdk+0x138130 sdk+0x13e094
+[dm] thread 0x1008 'Taskset0Thread0' priority 44 core 0 mask 0x7 CPU 2.29s svc 52515  created at tick 0 (229.3 s ago) waits:address addr=0x77a05e3258 last svc 0x34 lr=sdk+0xc435e8
+[dm]   0x1008 waited-for object, 64 bytes from 0x77a05e3250: 00000000 00000000 00000001 00000000 00000001 00000000 a208e007 00000077 a208e007 00000077 00000000 00000001 a20cf007 00000077 a20cf007 00000077 
+[dm]   0x1008 backtrace: main+0x120120 main+0x121804 sdk+0x1423f4 sdk+0x138130 sdk+0x13e094
+[dm] thread 0x1007 'GV_PAD_HANGUP' priority 44 core 1 mask 0x6 CPU 0.04s svc 459  created at tick 0 (229.3 s ago) waits:running/not waiting addr=0 last svc 0xb lr=sdk+0xc43010
+[dm]   0x1007 registers pc=0x7c1f0b33ec x0=0xfffffffffffffffc x1=0 x2=0x18 x3=0x102f4abf50 x4=0xffffffffffffff x5=0x186dcc x6=0x10 x7=0x7f7f7f7f7f7f7f7f x8=0x65 x9=0 x10=0xdd82688 x11=0x3b9ac9ff x12=0x7c2cf31030 x13=0x7fffffff x14=0x186dcc x15=0x102f4ae693 x16=0x78984482d8 x17=0x7c1f0b33e0 x18=0x776e1ea000 x19=0xb400007a2a002370 x20=0x2ecf42f2b20 x21=0x3b9aca00 x22=0x186a0 x23=0x10 x24=0x4e20 x25=0x44b82fa09b5a53 x26=0x7854b56ff8 x27=0x7898e16000 x28=0x7798d7bbb0
+[dm]   0x1007 x19 → 128 bytes from 0xb400007a2a002370: 00001007 00000000 00000057 00000000 632f1040 00000078 a1f9f000 00000077 98d7bfe0 00000077 0000002c 00000001 00000006 00000000 83a52aa1 000002b7 00000000 00000000 00000000 00000000 00000001 00000000 00000000 00000000 54b56cb0 00000078 00000000 00000000 00000000 00000000 00000000 00000000 
+[dm]   0x1007 backtrace: sdk+0x50f3f0 sdk+0x53e370 main+0x95306c main+0x121804 sdk+0x1423f4 sdk+0x138130 sdk+0x13e094
+[dm] thread 0x1006 'GV_SUB_THREAD' priority 44 core 1 mask 0x6 CPU 0.00s svc 1  created at tick 0 (229.3 s ago) waits:condvar addr=0x788d4fbfb4 lock word 0 condvar key 0x788d4fbfd4=0x1 wait #17 last svc 0x1c lr=sdk+0xc432fc
+[dm]   0x1006 waited-for object, 64 bytes from 0x788d4fbfb0: 00000001 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000001 00000001 8d4fbfb0 00000078 00000001 00000000 00000000 00000000 
+[dm]   0x1006 backtrace: sdk+0x140f4c main+0x95479c main+0x121804 sdk+0x1423f4 sdk+0x138130 sdk+0x13e094
+[dm] thread 0x1005 'PthreadWorker' priority 28 core 0 mask 0x1 CPU 0.00s svc 81  created at tick 0 (229.3 s ago) waits:condvar addr=0x7863d06e04 lock word 0 condvar key 0x7863d06e08=0x1 wait #358773 last svc 0x1c lr=sdk+0xc432fc
+[dm]   0x1005 waited-for object, 64 bytes from 0x7863d06e00: 00000001 00000000 00000001 00000000 a1f7b000 00000077 a23eb000 00000077 a23eb000 00000077 a23eb008 00000077 a1f96000 00000077 a1f7c000 00000077 
+[dm]   0x1005 backtrace: sdk+0x143084 sdk+0x138130 sdk+0x13e094
+[dm] thread 0x1004 'GV_PAD' priority 44 core 1 mask 0x6 CPU 1.08s svc 13673  created at tick 0 (229.3 s ago) waits:running/not waiting addr=0 last svc 0xb lr=sdk+0xc43010
+[dm]   0x1004 registers pc=0x7c1f0b33ec x0=0xfffffffffffffffc x1=0 x2=0x18 x3=0x102fa04b50 x4=0xffffffffffffff x5=0x186e5e x6=0x788d4fbb80 x7=0x788d4fb344 x8=0x65 x9=0 x10=0x1f744039 x11=0x3b9ac9ff x12=0x7c2cf31030 x13=0x7fffffff x14=0x186e5e x15=0x102fa174ca x16=0x78984482d8 x17=0x7c1f0b33e0 x18=0x785376e000 x19=0xb400007a29e669e0 x20=0x2ece83a030a x21=0x3b9aca00 x22=0x186a0 x23=0xf x24=0x4e20 x25=0x44b82fa09b5a53 x26=0 x27=0x7898e16000 x28=0x77949e09c0
+[dm]   0x1004 x19 → 128 bytes from 0xb400007a29e669e0: 00001004 00000000 00000054 00000000 632f1040 00000078 a1f96000 00000077 949e0fe0 00000077 0000002c 00000001 00000006 00000000 83a0287c 000002b7 00000000 00000000 00000000 00000000 00000001 00000000 00000000 00000000 54e68cb0 00000078 00000000 00000000 00000000 00000000 00000000 00000000 
+[dm]   0x1004 backtrace: sdk+0x50f3f0 sdk+0x53e370 main+0x951694 main+0x121804 sdk+0x1423f4 sdk+0x138130 sdk+0x13e094
+[dm] thread 0x1003 'Pthread_0x000000786A812C10' priority 44 core 1 mask 0x2 CPU 22.94s svc 6351  created at tick 0 (229.6 s ago) waits:condvar addr=0x783e6de0c4 lock word 0 condvar key 0x783e6de0cc=0x1 wait #358786 last svc 0x1c lr=sdk+0xc432fc
+[dm]   0x1003 waited-for object, 64 bytes from 0x783e6de0c0: 00000001 00000000 00000001 00000001 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 
+[dm]   0x1003 backtrace: sdk+0x135d24 sdk+0x141058 main+0x99e100 main+0x95c070 main+0x95bef4 main+0x95d178 main+0x99fc38 sdk+0x1423f4 sdk+0x138130 sdk+0x13e094
+[dm] thread 0x1002 'MGS4 MAIN' priority 44 core 0 mask 0x1 CPU 20.77s svc 1598234  created at tick 0 (229.7 s ago) waits:running/not waiting addr=0x786b72b34c last svc 0x1c lr=sdk+0xc432fc
+[dm] thread 0x1001 'main thread' priority 44 core 0 mask 0x7 CPU 0.12s svc 955  present since process start waits:sync object addr=0 last svc 0x18 lr=sdk+0xc4324c
+[dm]   0x1001 backtrace: sdk+0x138284 sdk+0x143428 sdk+0x142524 main+0x121a48 main+0x3d10 main+0x5a2c
+[dm] host thread 0x4371 'd0b01c4f4000:p2': libc.so+0xa6c2c libutils.so+0x17b9c(_ZN7android6Looper8pollOnceEiPiS1_PPv+0x78) libandroid_runtime.so+0x16283c
+[dm] host thread 0x4376 'Signal Catcher': libc.so+0xa664c libart.so+0x63ea3c(_ZN3art13SignalCatcher13WaitForSignalEPNS_6ThreadERNS_9SignalSetE+0xcc) libart.so+0x63d7cc(_ZN3art13SignalCatcher3RunEPv+0x110) libc.so+0xba654 libc.so+0x54000
+[dm] host thread 0x4377 'perfetto_hprof_': libc.so+0xa5968(read+0x8) libc.so+0xba654 libc.so+0x54000
+[dm] host thread 0x4378 'Jit thread pool': libc.so+0x4eb30(syscall+0x20) libart.so+0x68051c(_ZN3art10ThreadPool7GetTaskEPNS_6ThreadE+0x84) libart.so+0x67f8a4(_ZN3art16ThreadPoolWorker3RunEv+0x58) libart.so+0x67f368(_ZN3art16ThreadPoolWorker8CallbackEPv+0xb4) libc.so+0xba654 libc.so+0x54000
+[dm] host thread 0x4379 'HeapTaskDaemon': libc.so+0x4eb30(syscall+0x20) libart.so+0x3b88e0(_ZN3art2gc13TaskProcessor7GetTaskEPNS_6ThreadE+0x13c) libart.so+0x3b9244(_ZN3art2gc13TaskProcessor11RunAllTasksEPNS_6ThreadE+0x64) 0xd718070d8bbe8 0x790bd18936
+[dm] host thread 0x437a 'ReferenceQueueD': libc.so+0x4eb30(syscall+0x20) libart.so+0x55b194(_ZN3art7Monitor4WaitEPNS_6ThreadElibNS_11ThreadStateE+0x254) libart.so+0x55c924(_ZN3art7Monitor4WaitEPNS_6ThreadENS_6ObjPtrINS_6mirror6ObjectEEElibNS_11ThreadStateE+0x130) 0x1cc98070a802e0 0x790bd18936
+[dm] host thread 0x437b 'FinalizerDaemon': libc.so+0x4eb30(syscall+0x20) libart.so+0x55b194(_ZN3art7Monitor4WaitEPNS_6ThreadElibNS_11ThreadStateE+0x254) libart.so+0x55c924(_ZN3art7Monitor4WaitEPNS_6ThreadENS_6ObjPtrINS_6mirror6ObjectEEElibNS_11ThreadStateE+0x130) 0x447f8070a802e0 0x790bd18936
+[dm] host thread 0x437c 'FinalizerWatchd': libc.so+0x4eb30(syscall+0x20) libart.so+0x55b194(_ZN3art7Monitor4WaitEPNS_6ThreadElibNS_11ThreadStateE+0x254) libart.so+0x55c924(_ZN3art7Monitor4WaitEPNS_6ThreadENS_6ObjPtrINS_6mirror6ObjectEEElibNS_11ThreadStateE+0x130) 0x1e638070a802e0 0x790bd18936
+[dm] host thread 0x437d 'binder:17265_1': libc.so+0xa5c4c libbinder.so+0x5c2a4(_ZN7android14IPCThreadState14talkWithDriverEb+0x120) libbinder.so+0x5c598(_ZN7android14IPCThreadState20getAndExecuteCommandEv+0x20) libbinder.so+0x5cee4(_ZN7android14IPCThreadState14joinThreadPoolEb+0x4c) libbinder.so+0x8cdec libutils.so+0x13418(_ZN7android6Thread11_threadLoopEPv+0x1ac) libandroid_runtime.so+0xcba04(_ZN7android14AndroidRuntime15javaThreadShellEPv+0x94) libc.so+0xba654 libc.so+0x54000
+[dm] host thread 0x437e 'binder:17265_2': libc.so+0xa5c4c libbinder.so+0x5c2a4(_ZN7android14IPCThreadState14talkWithDriverEb+0x120) libbinder.so+0x5c598(_ZN7android14IPCThreadState20getAndExecuteCommandEv+0x20) libbinder.so+0x5cee4(_ZN7android14IPCThreadState14joinThreadPoolEb+0x4c) libbinder.so+0x8cdec libutils.so+0x13418(_ZN7android6Thread11_threadLoopEPv+0x1ac) libandroid_runtime.so+0xcba04(_ZN7android14AndroidRuntime15javaThreadShellEPv+0x94) libc.so+0xba654 libc.so+0x54000
+[dm] host thread 0x4380 'Profile Saver': libc.so+0x4eb30(syscall+0x20) libart.so+0x4252dc(_ZN3art12ProfileSaver3RunEv+0x228) libart.so+0x42a740(_ZN3art12ProfileSaver21RunProfileSaverThreadEPv+0xb8) libc.so+0xba654 libc.so+0x54000
+[dm] host thread 0x4381 'RenderThread': libc.so+0xa6c2c libutils.so+0x17b9c(_ZN7android6Looper8pollOnceEiPiS1_PPv+0x78) libhwui.so+0x27408c libhwui.so+0x295050 libutils.so+0x13418(_ZN7android6Thread11_threadLoopEPv+0x1ac) libc.so+0xba654 libc.so+0x54000
+[dm] host thread 0x4387 'Thread-3': libc.so+0x4eb30(syscall+0x20) libc.so+0xb9928(pthread_cond_wait+0x54) libmgs2.so+0x1ad3c0 libc.so+0xba654 libc.so+0x54000
+[dm] host thread 0x4388 'Thread-2': libc.so+0xa63ec(nanosleep+0xc) libmgs2.so+0x1392b0 libc.so+0xba654 libc.so+0x54000
+[dm] host thread 0x4389 'Thread-5': libc.so+0xa63ec(nanosleep+0xc) libc.so+0xba654 libc.so+0x54000
+[dm] host thread 0x438a 'Thread-4': libc.so+0xa6c2c libutils.so+0x17b9c(_ZN7android6Looper8pollOnceEiPiS1_PPv+0x78) libandroid.so+0x1859c(ALooper_pollOnce+0x6c) libmgs2.so+0x13ad70 libc.so+0xba654 libc.so+0x54000
+[dm] host thread 0x438c 'd0b01c4f4000:p2': libc.so+0xa664c libmgs2.so+0xdef4c libc.so+0xba654 libc.so+0x54000
+[dm] host thread 0x4393 'VsyncReceiver': libc.so+0xa6c2c libutils.so+0x17b9c(_ZN7android6Looper8pollOnceEiPiS1_PPv+0x78) libandroid.so+0x1859c(ALooper_pollOnce+0x6c) libpenguin_impl.so+0xcbc0 libc.so+0xba654 libc.so+0x54000
+[dm] host thread 0x4394 'hwuiTask0': libc.so+0x4eb30(syscall+0x20) libc.so+0xb9928(pthread_cond_wait+0x54) libc++.so+0x58278(_ZNSt3__118condition_variable4waitERNS_11unique_lockINS_5mutexEEE+0x1c) libhwui.so+0x298a28 libhwui.so+0x298c68 libc.so+0xba654 libc.so+0x54000
+[dm] host thread 0x4395 'hwuiTask1': libc.so+0x4eb30(syscall+0x20) libc.so+0xb9928(pthread_cond_wait+0x54) libc++.so+0x58278(_ZNSt3__118condition_variable4waitERNS_11unique_lockINS_5mutexEEE+0x1c) libhwui.so+0x298a28 libhwui.so+0x298c68 libc.so+0xba654 libc.so+0x54000
+[dm] host thread 0x4396 'binder:17265_3': libc.so+0xa5c4c libbinder.so+0x5c2a4(_ZN7android14IPCThreadState14talkWithDriverEb+0x120) libbinder.so+0x5c598(_ZN7android14IPCThreadState20getAndExecuteCommandEv+0x20) libbinder.so+0x5cee4(_ZN7android14IPCThreadState14joinThreadPoolEb+0x4c) libbinder.so+0x8cdec libutils.so+0x13418(_ZN7android6Thread11_threadLoopEPv+0x1ac) libandroid_runtime.so+0xcba04(_ZN7android14AndroidRuntime15javaThreadShellEPv+0x94) libc.so+0xba654 libc.so+0x54000
+[dm] host thread 0x439b 'dm-vk-complete': libc.so+0x4eb30(syscall+0x20) libc.so+0xb9928(pthread_cond_wait+0x54) libmgs2.so+0x1597c8 libc.so+0xba654 libc.so+0x54000
+[dm] host thread 0x43b5 'd0b01c4f4000:p2': libc.so+0xa63ec(nanosleep+0xc) libmgs2.so+0xc564c libc.so+0xba654 libc.so+0x54000
+[dm] host thread 0x43b6 'd0b01c4f4000:p2': libc.so+0x4eb30(syscall+0x20) libc.so+0x61264(sem_wait+0x74) libmgs2.so+0xc551c libc.so+0xba654 libc.so+0x54000
+[dm] host thread 0x43b8 'AudioTrack': libc.so+0x4eb30(syscall+0x20) libaudioclient.so+0x99174(_ZN7android10AudioTrack12obtainBufferEPNS0_6BufferEPK8timespecPS3_Pm+0x248) libaudioclient.so+0x97fc4(_ZN7android10AudioTrack18processAudioBufferEv+0xa50) libaudioclient.so+0x97278(_ZN7android10AudioTrack16AudioTrackThread10threadLoopEv+0x124) libutils.so+0x13418(_ZN7android6Thread11_threadLoopEPv+0x1ac) libandroid_runtime.so+0xcba04(_ZN7android14AndroidRuntime15javaThreadShellEPv+0x94) libc.so+0xba654 libc.so+0x54000
+[dm] host thread 0x43b9 'd0b01c4f4000:p2': libc.so+0x4eb30(syscall+0x20) libc.so+0x61264(sem_wait+0x74) libmgs2.so+0xc551c libc.so+0xba654 libc.so+0x54000
+[dm] host thread 0x43ba 'AudioTrack': libc.so+0x4eb30(syscall+0x20) libaudioclient.so+0x99174(_ZN7android10AudioTrack12obtainBufferEPNS0_6BufferEPK8timespecPS3_Pm+0x248) libaudioclient.so+0x97fc4(_ZN7android10AudioTrack18processAudioBufferEv+0xa50) libaudioclient.so+0x97278(_ZN7android10AudioTrack16AudioTrackThread10threadLoopEv+0x124) libutils.so+0x13418(_ZN7android6Thread11_threadLoopEPv+0x1ac) libandroid_runtime.so+0xcba04(_ZN7android14AndroidRuntime15javaThreadShellEPv+0x94) libc.so+0xba654 libc.so+0x54000
+[dm] host thread 0x43c6 'vk present': libc.so+0x4eb30(syscall+0x20) libc.so+0xb9928(pthread_cond_wait+0x54) libmgs2.so+0x189030 libc.so+0xba654 libc.so+0x54000
+[dm] host thread 0x43c7 'binder:17265_3': libc.so+0x4eb30(syscall+0x20) libc.so+0xb9928(pthread_cond_wait+0x54) libc++.so+0x58278(_ZNSt3__118condition_variable4waitERNS_11unique_lockINS_5mutexEEE+0x1c) libgui.so+0xad604 libgui.so+0xad9dc(_ZNSt3__114__thread_proxyINS_5tupleIJNS_10unique_ptrINS_15__thread_structENS_14default_deleteIS3_EEEEMN7android11AsyncWorkerEFvvEPS8_EEEEEPvSD_+0x44) libc.so+0xba654 libc.so+0x54000
+[dm] host thread 0x4443 'binder:17265_4': libc.so+0xa5c4c libbinder.so+0x5c2a4(_ZN7android14IPCThreadState14talkWithDriverEb+0x120) libbinder.so+0x5c598(_ZN7android14IPCThreadState20getAndExecuteCommandEv+0x20) libbinder.so+0x5cee4(_ZN7android14IPCThreadState14joinThreadPoolEb+0x4c) libbinder.so+0x8cdec libutils.so+0x13418(_ZN7android6Thread11_threadLoopEPv+0x1ac) libandroid_runtime.so+0xcba04(_ZN7android14AndroidRuntime15javaThreadShellEPv+0x94) libc.so+0xba654 libc.so+0x54000
+[dm] host thread 0x4564 'queued-work-loo': libc.so+0xa6c2c libutils.so+0x17b9c(_ZN7android6Looper8pollOnceEiPiS1_PPv+0x78) libandroid_runtime.so+0x16283c

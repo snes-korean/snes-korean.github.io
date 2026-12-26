@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>MGS4 안드로이드 포트 버그 제보 (AYN Thor)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nanum+Myeongjo:wght@400;700;800&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+<style>pre{font-family:Consolas,"D2Coding",ui-monospace,monospace;background:var(--paper2);border:1px solid var(--line);border-radius:4px;padding:12px 14px;overflow-x:auto;font-size:13px;line-height:1.5}pre code{background:none;border:0;padding:0;font:inherit;white-space:pre}.tw{overflow-x:auto;margin:12px 0}.rep{border-collapse:collapse;width:100%}.rep th,.rep td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}.rep td:first-child:not(:only-child){min-width:2.2em}#b2 .rep td:first-child{min-width:9em}.rep th{background:var(--paper2);white-space:nowrap}main code,main td a{overflow-wrap:anywhere}main li{margin:6px 0}figure{margin:16px 0}figure img{width:100%;height:auto;display:block;border:1px solid var(--line)}figcaption{font-size:13px;margin-top:6px}</style>
+</head><body>
+<div class="bar"><div class="wrap"><a class="brand" href="../"><i>韓</i><span>SNES 한글화</span></a><span class="crumb">&nbsp;›&nbsp; <b>MGS4 버그 제보</b></span></div></div>
+<header class="hero"><div class="wrap" style="grid-template-columns:1fr"><div><div class="kicker">BUG REPORT · 2026-12-26</div><h1>MGS4 안드로이드 포트 버그 제보<small>AYN Thor · 일반판 APK</small></h1>
+<p class="lead">액트 4 브리핑 뒤 튕김과 액트 3 후반 이후 컷씬 영상 문제를 포함한 4건입니다. 로그, 화면, 재현용 세이브를 함께 올렸습니다.</p></div></div></header>
+<nav class="toc" aria-label="목차"><div class="wrap"><span>목차</span><a href="#summary">요약</a><a href="#files">파일 받기</a><a href="#env">환경</a><a href="#b1">1 튕김</a><a href="#b2">2 컷씬</a><a href="#b3">3 색 번짐</a><a href="#b4">4 한글</a><a href="#extra">참고</a><a href="#save">세이브</a></div></nav>
+<main>
+<section id="summary"><div class="wrap"><h2>요약</h2><div class="tw"><table class="rep">
+<thead>
+<tr>
+<th>#</th>
+<th>증상</th>
+<th>심각도</th>
+<th>로그 근거</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>액트 4 브리핑이 끝나면 앱이 튕김</td>
+<td><strong>진행 불가</strong></td>
+<td>있음 (같은 지점에서 2회 확인)</td>
+</tr>
+<tr>
+<td>2</td>
+<td>액트 3 마지막 솔리드·리퀴드 첫 대면 씬 이후 컷씬 영상이 전부 안 나옴</td>
+<td><strong>높음</strong></td>
+<td>있음 (재생 중 화면·로그 확보)</td>
+</tr>
+<tr>
+<td>3</td>
+<td>특정 색이 화면에 번짐 (간헐적)</td>
+<td>보통</td>
+<td>없음</td>
+</tr>
+<tr>
+<td>4</td>
+<td>한글이 일부 뭉개지거나 엉뚱한 글자로 나옴</td>
+<td>낮음</td>
+<td>화면 1장</td>
+</tr>
+</tbody>
+</table></div></div></section>
+<section id="files"><div class="wrap"><h2>파일 받기</h2><div class="btns"><a class="btn main" href="files/mgs4_report_all.zip" download>전체 한 번에 받기 (2.2MB)</a></div><div class="tw"><table class="dream wide"><tbody><tr><th>세이브</th><td><a href="files/mgs4_save_20261226-133915.zip" download>mgs4_save_20261226-133915.zip</a> <small>(2.2MB)</small><br>저장 슬롯 14개 전체</td></tr><tr><th>로그</th><td><a href="files/mgs4_p2_log.txt" download>mgs4_p2_log.txt</a> <small>(178KB)</small><br>12:27:36 튕김</td></tr><tr><th>로그</th><td><a href="files/mgs4_p2_log_prev.txt" download>mgs4_p2_log_prev.txt</a> <small>(149KB)</small><br>12:23:20 튕김</td></tr><tr><th>로그</th><td><a href="files/mgs4_p2_log_cutscene.txt" download>mgs4_p2_log_cutscene.txt</a> <small>(165KB)</small><br>13:36 검은 컷씬 재생 중</td></tr><tr><th>화면</th><td><a href="img/mgs4_cutscene_black.png" download>mgs4_cutscene_black.png</a> <small>(51KB)</small><br>13:36 검은 컷씬</td></tr><tr><th>문서</th><td><a href="https://raw.githubusercontent.com/snes-korean/snes-korean.github.io/main/mgs4-report/_src/report.md">report.md</a><br>이 페이지와 같은 내용의 마크다운 원본</td></tr></tbody></table></div></div></section>
+<section id="env"><div class="wrap"><h2>환경</h2><div class="tw"><table class="rep">
+<thead>
+<tr>
+<th>항목</th>
+<th>값</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>기기</td>
+<td>AYN Thor (QCS8550, Adreno 740, RAM 16GB)</td>
+</tr>
+<tr>
+<td>OS</td>
+<td>Android 13, <code>Thor_V1.0.0.377_20260206_165408_user</code></td>
+</tr>
+<tr>
+<td>앱</td>
+<td><code>org.nx2a.t0100d0b01c4f4000</code>, versionName 1.0, versionCode 20000001</td>
+</tr>
+<tr>
+<td>APK</td>
+<td><code>mgs4.apk</code> (일반판), SHA256 <code>554eaa5e…e5e22b4ce6</code>, 배포본과 일치</td>
+</tr>
+<tr>
+<td>게임 데이터</td>
+<td>1.4.1 (v262144), p2 생성일 2026-12-13 10:34:56</td>
+</tr>
+<tr>
+<td>GPU 드라이버</td>
+<td>앱 내장 Turnip (<code>libvulkan.turnip.so</code>)</td>
+</tr>
+<tr>
+<td>설치 위치</td>
+<td>내장 저장소, 여유 공간 75GB</td>
+</tr>
+<tr>
+<td>앱 설정</td>
+<td><code>docked=1</code>, <code>rate=60</code>, <code>fps=0</code>, <code>overlay=0</code>, <code>fsr1=1</code></td>
+</tr>
+</tbody>
+</table></div></div></section>
+<section id="b1"><div class="wrap"><h2>1. 액트 4 브리핑 종료 직후 튕김</h2><p><strong>재현:</strong> 액트 4 브리핑을 끝까지 진행하면 다음 장면으로 넘어가면서 앱이 종료됨.</p>
+<p><strong>발생 기록:</strong> 2026-12-26에 p2 프로세스가 status 134(SIGABRT)로 3회 종료됨.</p>
+<div class="tw"><table class="rep">
+<thead>
+<tr>
+<th>시각</th>
+<th>로그</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>12:22:12</td>
+<td>덮어써져 없음</td>
+</tr>
+<tr>
+<td>12:23:20</td>
+<td><a href="files/mgs4_p2_log_prev.txt"><code>mgs4_p2_log_prev.txt</code></a></td>
+</tr>
+<tr>
+<td>12:27:36</td>
+<td><a href="files/mgs4_p2_log.txt"><code>mgs4_p2_log.txt</code></a></td>
+</tr>
+</tbody>
+</table></div>
+<p>로그가 남은 2회는 백트레이스가 완전히 같음.</p>
+<p><strong>확인된 내용</strong></p>
+<ul>
+<li>크래시 직전 마지막 줄은 p2(본편)가 p3(1편 회상)을 실행하는 호출임.</li>
+</ul>
+<pre><code>[dm] 229.824s oe::ExecuteProgram(3, 66 bytes of parameters): starting org.nx2a.t0100d0b01c4f4000p3 and ending this program
+[dm] CRASH sig=6 ... pc=libc.so+0x527b4(abort+0xa8)
+</code></pre>
+<ul>
+<li>그 호출을 처리하던 스레드가 <code>AttachCurrentThread</code>를 부르는 도중 ART가 스스로 abort함.</li>
+</ul>
+<pre><code>libart.so  art::Runtime::Abort
+libart.so  art::Thread::InitStackHwm +0x5a8
+libart.so  art::Thread::Init
+libart.so  art::Thread::Attach
+libart.so  art::Runtime::AttachCurrentThread
+libmgs2.so +0x135d80
+libmgs2.so +0xf0e5c
+main       +0x9190b0
+main       +0xad3f0
+main       +0x8ef25c
+...
+</code></pre>
+<ul>
+<li>레지스터가 가리키는 메모리에 abort 메시지 일부가 남아 있음.</li>
+</ul>
+<pre><code>thread.cc:1371] Check failed: FindStackTop() &gt; r...
+... reinterpret_cast&lt;void*&gt;(tlsPtr_.stack_end)=
+</code></pre>
+<ul>
+<li>같은 <code>ExecuteProgram</code>이라도 p0 → p2 실행은 정상 동작함.</li>
+<li>p3 데이터는 아직 설치되지 않은 상태임(<code>files/p3</code> 폴더 없음). <code>mgs4-p3-data.nx2apak</code>은 Download 폴더에 있고, SHA256이 배포본과 일치함(<code>b4d41a85…f4421e5e1</code>).</li>
+</ul>
+<p><strong>추정 (확인 필요):</strong> 게스트 스택에서 실행 중인 스레드가 JNI attach를 하면서, 현재 스택 위치가 ART가 아는 pthread 스택 범위를 벗어나 검사에 걸린 것으로 보임. 그렇다면 <code>ExecuteProgram</code>의 JNI 호출을 이미 attach된 호스트 스레드로 넘기는 방식이 해결 후보임.</p>
+<p><strong>문의:</strong> 수정 전까지 이 구간을 넘어갈 방법이 있는지, p3를 미리 설치할 방법이 있는지 궁금합니다.</p></div></section>
+<section id="b2"><div class="wrap"><h2>2. 액트 3 후반부터 컷씬 영상이 안 나옴</h2><p><strong>증상:</strong> 액트 3 마지막, 솔리드와 리퀴드가 만나는 첫 씬 이후로 컷씬이 전부 영상 없이 진행됨.</p>
+<p><strong>확인된 내용</strong></p>
+<ul>
+<li><code>p2/RomFS/jp/BK2/BK2_NX</code>에 <code>.bk2</code> 파일 9개가 있음.</li>
+</ul>
+<pre><code>d1060_mv    88,068,136
+d3272_pdm   1,774,403,396
+d3274_pdm   706,548,416
+d4030_pdm   174,517,320
+d5120_24d   383,272,732
+d5130_pdm   1,505,802,732
+d6017_mv    37,255,652
+d6070_mv    233,741,752
+d6080_mv    52,565,364
+</code></pre>
+<ul>
+<li>설치에 쓴 p2 팩의 SHA256은 배포본과 일치했음(<code>c3a87242…1c727327fd</code>).</li>
+<li>2026-12-26 13:36:42, 증상이 나오는 컷씬 도중에 화면과 로그를 확보함(<a href="img/mgs4_cutscene_black.png"><code>mgs4_cutscene_black.png</code></a>, <a href="files/mgs4_p2_log_cutscene.txt"><code>mgs4_p2_log_cutscene.txt</code></a>).</li>
+<li>화면은 배경만 검고, 자막("GW를 통해 JD의 위치를 알아냈다.")은 정상 표시됨. 3초 뒤 화면도 배경은 계속 검음.</li>
+<li>게임은 멈추지 않음. 30fps로 계속 화면을 내보내고, 버려진 프레임은 0, 크래시와 렌더링 오류 줄도 없음.</li>
+<li>최근 600프레임 평균 드로우 수가 크게 줄어 있음.</li>
+</ul>
+<div class="tw"><table class="rep">
+<thead>
+<tr>
+<th>구간</th>
+<th>프레임당 드로우</th>
+<th>GPU 사용</th>
+<th>텍스처 업로드</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>검은 컷씬 (161초)</td>
+<td>30</td>
+<td>2.59 ms</td>
+<td>0.00 MB</td>
+</tr>
+<tr>
+<td>액트 4 브리핑 구간 (<a href="files/mgs4_p2_log.txt"><code>mgs4_p2_log.txt</code></a>, 181초)</td>
+<td>1234</td>
+<td>10.38 ms</td>
+<td>0.00 MB</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>로그에 영상 파일 열기나 디코딩 관련 줄이 없어서, 이 컷씬이 <code>.bk2</code> 영상인지 실시간 렌더링인지는 로그만으로 구분할 수 없음.</li>
+</ul><figure><a href="img/mgs4_cutscene_black.png"><img src="img/mgs4_cutscene_black.png" alt="배경은 검고 아래쪽 자막만 보이는 컷씬 화면" width="1920" height="1080" loading="lazy"></a><figcaption>13:36:42 화면. 자막만 나오고 배경은 검음</figcaption></figure></div></section>
+<section id="b3"><div class="wrap"><h2>3. 특정 색이 화면에 번짐</h2><p><strong>증상:</strong> 플레이 중간중간 특정 색이 화면에 번짐. 항상 나오지는 않음.</p>
+<p><strong>확인된 내용:</strong> 내장 Turnip 드라이버, <code>fsr1=1</code> 상태에서 발생. 다른 드라이버나 FSR을 끈 상태는 시험하지 않음.</p></div></section>
+<section id="b4"><div class="wrap"><h2>4. 한글이 일부 뭉개짐</h2><p><strong>증상:</strong> 한글 글자가 뭉개지거나 깨져 보이는 부분이 있음. 특정 액트가 아니라 전반적으로 나타남.</p>
+<p><strong>확인된 내용</strong></p>
+<ul>
+<li><a href="img/mgs4_cutscene_black.png"><code>mgs4_cutscene_black.png</code></a> 오른쪽 위에 뜻이 통하지 않는 문자열 "표축러습축료신봉뉴인"이 표시됨. 네 번째 글자는 오른쪽이 잘려 있음.</li>
+<li>같은 화면의 자막은 정상이므로, 이 항목이 쓰는 글꼴이나 문자 대응표가 자막과 다를 가능성이 있음(추정).</li>
+<li><code>docked=1</code>, <code>fsr1=1</code> 상태에서 발생. FSR을 끈 상태는 시험하지 않음.</li>
+</ul></div></section>
+<section id="extra"><div class="wrap"><h2>참고: 추가로 발견된 오류</h2><p>2026-12-26 11:28:23에 도구 화면(<code>ToolsActivity</code>)을 여는 과정에서 크래시가 1회 기록됨.</p>
+<pre><code>java.lang.UnsatisfiedLinkError: dlopen failed: library &quot;libdmhost.so&quot; not found
+    at org.nx2a.support.ToolsActivity.onCreate(ToolsActivity.java:58)
+</code></pre>
+<p>MGS4 앱의 백트레이스에 나오는 라이브러리 이름은 <code>libmgs2.so</code>임.</p></div></section>
+<section id="save"><div class="wrap"><h2>재현용 세이브</h2><p>앱의 내보내기 기능으로 만든 폴더 <code>20261226-133915</code>를 그대로 압축함(89개 파일, 3,075,745바이트). 앱 로그의 내보내기 기록과 파일 수, 용량이 일치함. 앱 설정은 <code>en Korean resources</code>.</p>
+<p>저장 시각은 슬롯 이름의 16진수 값을 시간으로 바꾼 것임.</p>
+<div class="tw"><table class="rep">
+<thead>
+<tr>
+<th>슬롯</th>
+<th>저장 시각</th>
+<th>용도</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>BLJM67001G6B2F32E1</code></td>
+<td>12-26 12:22:09</td>
+<td><strong>1번 튕김 재현용.</strong> 첫 크래시(12:22:12) 3초 전 저장</td>
+</tr>
+<tr>
+<td><code>BLJM67001G6B2F2BDB</code></td>
+<td>12-26 11:52:11</td>
+<td>1번 튕김 재현용(한 단계 앞)</td>
+</tr>
+<tr>
+<td><code>BLJM67001G6B2F25F3</code></td>
+<td>12-26 11:26:59</td>
+<td>2번 컷씬 재현용 후보</td>
+</tr>
+<tr>
+<td><code>BLJM67001G6B2F1639</code></td>
+<td>12-26 10:19:53</td>
+<td>2번 컷씬 재현용 후보(더 앞)</td>
+</tr>
+</tbody>
+</table></div></div></section>
+</main>
+</body></html>
